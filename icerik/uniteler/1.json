@@ -1,0 +1,56 @@
+{
+  "1.1": {"sure":4,"ozet":"Sola gittikçe ses kalınlaşır, sağa gittikçe incelir.","adimlar":[
+    {"tur":"anlat","baslik":"Sola kalın, sağa ince","metin":"Piyanonun solunda kalın, uzun teller varmış gibi düşün; sağa gittikçe teller kısalır, ses incelir. Dinle ve telleri izle.","etiket":[["Do2","Si2","kalın"],["Do6","Do7","ince"]],"dinlet":[["Do2",2],["Do3",2],["Do4",2],["Do5",2],["Do6",2],["Do7",2]],"resim":"teller"},
+    {"tur":"ara","baslik":"Sol uçta üç ayrı tuşa bas","metin":"Hangileri olduğu önemli değil. Sesin ne kadar kalın olduğunu duy.","etiket":[["Do2","Si2","buradan"]],"alan":["Do2","Si2"],"yeter":3,"bitince":"Kalın sesler bunlar.","resim":"teller"},
+    {"tur":"ara","baslik":"Şimdi sağ uçta üç ayrı tuşa","metin":"Aynı işi öbür uçta yap.","etiket":[["Do6","Do7","buradan"]],"alan":["Do6","Do7"],"yeter":3,"bitince":"İnce sesler de bunlar.","resim":"teller"},
+    {"tur":"kulak","baslik":"İkinci ses hangi yöne gitti?","metin":"İki ses duyacaksın. İkincisi inceldiyse sağ yarıdan, kalınlaştıysa sol yarıdan bir tuşa bas.","etiket":[["Do2","Si3","kalınlaştı"],["Do5","Do7","inceldi"]],"ciftler":[["Do3","Do6"],["Sol5","Do3"],["Do4","Do5"],["La4","Re4"],["Mi4","La4"]],"resim":"teller"}
+  ]},
+  "1.2": {"sure":4,"ozet":"Siyah tuşlar hep aynı sırayla gelir: ikili, üçlü, ikili, üçlü.","adimlar":[
+    {"tur":"anlat","baslik":"Siyah tuşlar ikili ve üçlü durur","metin":"Klavyede yolunu siyah tuşlarla bulursun. Bir ikili, bir üçlü; soldan sağa hep böyle tekrar eder.","etiket":[["Do4","Mi4","ikili"],["Fa4","Si4","üçlü"]],"yakin":["Do4","Si4"]},
+    {"tur":"ara","baslik":"Üç tane ikili grup bul","metin":"Her grubun iki siyah tuşuna da bas. Sırayla ya da birlikte.","gruplar":[["Do#2","Re#2"],["Do#3","Re#3"],["Do#4","Re#4"],["Do#5","Re#5"],["Do#6","Re#6"]],"yeter":3,"yanlis":"Bu tuş ikili bir grupta değil. Yanında tek siyah komşusu olanları ara.","bitince":"İkililer tamam."},
+    {"tur":"ara","baslik":"İki tane de üçlü grup","metin":"Bu kez yan yana üç siyah tuş.","gruplar":[["Fa#2","Sol#2","La#2"],["Fa#3","Sol#3","La#3"],["Fa#4","Sol#4","La#4"],["Fa#5","Sol#5","La#5"],["Fa#6","Sol#6","La#6"]],"yeter":2,"yanlis":"Bu tuş üçlü bir grupta değil. Yan yana üç siyah tuş ara.","bitince":"Artık ikiliyle üçlüyü ayırıyorsun."}
+  ]},
+  "1.3": {"sure":4,"ozet":"Do, ikili siyah grubun hemen solundaki beyaz tuştur.","adimlar":[
+    {"tur":"anlat","baslik":"Do, ikilinin hemen solunda","metin":"İkili siyah grubu bul, solundaki beyaz tuşa bak. O tuşun adı Do.","isaret":["Do4"],"etiket":[["Do#4","Re#4","ikili"]],"adlar":["Do4"],"dinlet":[["Do4",3]],"yakin":["Do4","Mi4"]},
+    {"tur":"cal","baslik":"Ortadaki Do'ya üç kez bas","metin":"Klavyenin ortasındaki bu tuşa orta Do denir. Hep buradan başlayacağız.","ezgi":[["Do4",1],["Do4",1],["Do4",1]],"yardim":"isaret","yakin":["Do4","Mi4"]},
+    {"tur":"ara","baslik":"Bütün Do'ları bul","metin":"Piyanonda altı tane var. İkili grupları izle.","gruplar":["Do2","Do3","Do4","Do5","Do6","Do7"],"yanlis":"Bu Do değil. İkili siyah grubun hemen solundaki beyaz tuşu ara.","bitince":"Altısını da buldun."}
+  ]},
+  "1.4": {"sure":5,"ozet":"Do, Re, Mi yan yana üç beyaz tuştur; ikili siyah grubu çevreler.","adimlar":[
+    {"tur":"anlat","baslik":"Do'nun yanında Re, onun yanında Mi","metin":"Re, ikili siyah grubun tam arasında. Mi ise sağında. Üçünü sırayla dinle.","adlar":["Do4","Re4","Mi4"],"dinlet":[["Do4",1],["Re4",1],["Mi4",2]],"yakin":["Do4","Mi4"]},
+    {"tur":"cal","baslik":"Çık ve in","metin":"Kırmızı işaretli tuşa bas, sıradaki kendiliğinden gösterilir.","ezgi":[["Do4",1],["Re4",1],["Mi4",1],["Re4",1],["Do4",1]],"yardim":"isaret","adlar":["Do4","Re4","Mi4"],"yakin":["Do4","Mi4"]},
+    {"tur":"cal","baslik":"Bu kez işaret yok","metin":"Adı oku, tuşu kendin bul.","ezgi":[["Mi4",1],["Do4",1],["Re4",1],["Mi4",1],["Re4",1],["Do4",1]]},
+    {"tur":"ara","baslik":"Bütün Re'leri bul","metin":"Hepsi ikili siyah grubun arasında. Beş tane var.","gruplar":["Re2","Re3","Re4","Re5","Re6"],"yanlis":"Bu Re değil. İki siyah tuşun tam arasına bak.","bitince":"Re'ler tamam."}
+  ]},
+  "1.5": {"sure":6,"ozet":"Yedi beyaz tuşun adı: Do, Re, Mi, Fa, Sol, La, Si. Sonra yine Do gelir.","adimlar":[
+    {"tur":"anlat","baslik":"Üçlü grubun çevresinde dört ad daha","metin":"Fa, üçlü siyah grubun hemen solunda. Ardından Sol, La ve Si gelir. Si'den sonra adlar yeniden Do'dan başlar.","etiket":[["Fa#4","La#4","üçlü"]],"adlar":["Fa4","Sol4","La4","Si4"],"dinlet":[["Fa4",1],["Sol4",1],["La4",1],["Si4",1],["Do5",2]],"yakin":["Fa4","Do5"]},
+    {"tur":"cal","baslik":"Fa'dan Do'ya","metin":"İşaretleri izle.","ezgi":[["Fa4",1],["Sol4",1],["La4",1],["Si4",1],["Do5",1]],"yardim":"isaret","adlar":["Fa4","Sol4","La4","Si4","Do5"],"yakin":["Fa4","Do5"]},
+    {"tur":"cal","baslik":"Yedisini birden, işaretsiz","metin":"Orta Do'dan başla.","ezgi":[["Do4",1],["Re4",1],["Mi4",1],["Fa4",1],["Sol4",1],["La4",1],["Si4",1],["Do5",1]]},
+    {"tur":"cal","baslik":"Karışık sırayla","metin":"Siyah grupları izleyerek bul.","ezgi":[["Sol4",1],["Do4",1],["La4",1],["Fa4",1],["Si4",1],["Re4",1],["Mi4",1]]}
+  ]},
+  "1.6": {"sure":4,"ozet":"Dik otur, dirseğin tuşlarla aynı hizada, bileğin gevşek olsun.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Önce oturuş","metin":"Taburenin ön yarısına, klavyenin ortasına otur. Sırtın dik, ayakların yerde. Dirseğin tuşlarla yaklaşık aynı hizada; değilse tabureyi ayarla.","resim":"oturus"},
+    {"tur":"anlat","baslik":"Avucunda yumurta varmış gibi","metin":"Parmaklar kavisli, uçları tuşta. Bilek ne çökük ne kalkık. Omzunu bir kez kaldırıp bırak: çalarken de o kadar gevşek kal. Ağrı olursa dur.","resim":"bilek"},
+    {"tur":"cal","baslik":"Kolunun ağırlığıyla bas","metin":"Tuşu itme, kolunu bırak. Her basıştan sonra bileğini yokla: sıkıysa gevşet.","ezgi":[["Do4",1],["Do4",1],["Do4",1],["Do4",1],["Do4",1]],"yardim":"isaret"},
+    {"tur":"soru","sorular":[["Dirseğin nerede durmalı?",["Tuşlarla aynı hizada","Tuşlardan çok aşağıda","Omzunun yanında yukarıda"],"Böylece kolun ağırlığı parmağa rahatça iner."],["Parmakların nasıl dursun?",["Kavisli ve gevşek","Dümdüz ve gergin","Kıvrılmış, tırnak üstünde"],"Kavisli parmak hem hızlı hem yormadan çalışır."]]}
+  ]},
+  "1.7": {"sure":5,"ozet":"Başparmak 1, serçe parmak 5. İki elde de böyle.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Her parmağın bir numarası var","metin":"İki elde de başparmak 1, serçe parmak 5. Nota kâğıdında notanın yanındaki küçük sayı, hangi parmakla çalacağını söyler.","resim":"eller"},
+    {"tur":"cal","baslik":"Sağ el: 1, 2, 3, 4, 5","metin":"Başparmağını orta Do’ya koy, öbür parmaklar yan yana tuşlara insin. Sayıyı oku, o parmakla bas.","ezgi":[["Do4",1],["Re4",1],["Mi4",1],["Fa4",1],["Sol4",1],["Fa4",1],["Mi4",1],["Re4",1],["Do4",1]],"parmaklar":[1,2,3,4,5,4,3,2,1],"yardim":"isaret"},
+    {"tur":"cal","baslik":"Sol el: 5, 4, 3, 2, 1","metin":"Serçe parmağın bir soldaki Do’da, başparmağın Sol’de.","ezgi":[["Do3",1],["Re3",1],["Mi3",1],["Fa3",1],["Sol3",1],["Fa3",1],["Mi3",1],["Re3",1],["Do3",1]],"parmaklar":[5,4,3,2,1,2,3,4,5],"yardim":"isaret"},
+    {"tur":"cal","baslik":"Sağ el, karışık","metin":"Elin yerinden oynamasın. İşaret yok, sayıya güven.","ezgi":[["Do4",1],["Mi4",1],["Sol4",1],["Mi4",1],["Re4",1],["Fa4",1],["Re4",1],["Do4",1]],"parmaklar":[1,3,5,3,2,4,2,1]},
+    {"tur":"soru","sorular":[["İki elde de 3 numara hangisi?",["Orta parmak","İşaret parmağı","Yüzük parmağı"],"Ortadaki parmak 3, sayım başparmaktan başlar."]]}
+  ]},
+  "1.8": {"sure":5,"ozet":"Elini oynatmadan, beş parmakla bir ezgi çaldın.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"El yerinde, parmaklar çalışır","metin":"Başparmak Do’da, serçe parmak Sol’de. Beş parmak beş tuşun üstünde bekler; bakmadan bulabilmek için elini kaldırma.","yakin":["Do4","Sol4"],"adlar":["Do4","Re4","Mi4","Fa4","Sol4"],"dinlet":[["Mi4",1],["Mi4",1],["Fa4",1],["Sol4",1],["Sol4",1],["Fa4",1],["Mi4",1],["Re4",1]]},
+    {"tur":"cal","baslik":"Ezginin ilk yarısı","metin":"Üçüncü parmakla, Mi’den başla. Beethoven’ın Neşeye Övgü’sü.","ezgi":[["Mi4",1],["Mi4",1],["Fa4",1],["Sol4",1],["Sol4",1],["Fa4",1],["Mi4",1],["Re4",1]]},
+    {"tur":"cal","baslik":"İkinci yarısı","metin":"Şimdi başparmaktan başlıyorsun.","ezgi":[["Do4",1],["Do4",1],["Re4",1],["Mi4",1],["Re4",1],["Do4",1],["Do4",1]]},
+    {"tur":"cal","baslik":"Baştan sona","metin":"Tuşlara bakmamayı dene, parmaklarına güven.","ezgi":[["Mi4",1],["Mi4",1],["Fa4",1],["Sol4",1],["Sol4",1],["Fa4",1],["Mi4",1],["Re4",1],["Do4",1],["Do4",1],["Re4",1],["Mi4",1],["Re4",1],["Do4",1],["Do4",1]]}
+  ]},
+  "1.9": {"sure":5,"ozet":"Klavyede yolunu artık kendin buluyorsun.","ogretir":{},"adimlar":[
+    {"tur":"ara","baslik":"Bütün Fa’ları bul","metin":"Üçlü siyah grubun hemen solunda. Beş tane var.","gruplar":["Fa2","Fa3","Fa4","Fa5","Fa6"],"yanlis":"Bu Fa değil. Üçlü siyah grubun hemen solundaki beyaz tuşu ara.","bitince":"Beşi de tamam."},
+    {"tur":"ara","baslik":"Bütün La’ları bul","metin":"Üçlü grubun içinde, ikinci ile üçüncü siyah tuşun arasında.","gruplar":["La2","La3","La4","La5","La6"],"yanlis":"Bu La değil. Üçlü grubun ikinci ve üçüncü siyah tuşunun arasına bak.","bitince":"La’lar da tamam."},
+    {"tur":"cal","baslik":"Adını oku, tuşu bul","metin":"Orta Do’dan sağa doğru yedi tuş içinde.","ezgi":[["Fa4",1],["Do4",1],["Si4",1],["Re4",1],["La4",1],["Mi4",1],["Sol4",1],["Do4",1]]},
+    {"tur":"cal","baslik":"Sol elle de","metin":"Serçe parmak kalın Do’da.","ezgi":[["Do3",1],["Mi3",1],["Sol3",1],["Fa3",1],["Re3",1],["Do3",1]]},
+    {"tur":"soru","sorular":[["Siyah tuşlar hangi düzende?",["İkili ve üçlü gruplar","Hep ikili gruplar","Eşit aralıklarla"],"Yolunu bu düzen gösterir."],["Si’nin sağındaki beyaz tuş?",["Do","La","Re"],"Yedi addan sonra yeniden Do gelir."]]}
+  ]}
+}

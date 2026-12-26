@@ -1,0 +1,49 @@
+{
+  "3.1": {"sure":3,"ozet":"Yukarı çıkan nota incelir, aşağı inen kalınlaşır.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Beş çizgi, dört aralık","metin":"Notalar bu beş çizginin üstüne ya da aralarına yazılır; adı dizek. Çizgiler ve aralıklar aşağıdan yukarı sayılır.","resim":"dizek"},
+    {"tur":"anlat","baslik":"Merdiven gibi","metin":"Her çizgi ve her aralık bir basamak, her basamak bir beyaz tuş. Kâğıtta yukarı çıkmak klavyede sağa gitmektir.","resim":"dizek"},
+    {"tur":"soru","sorular":[["En alttaki çizgi kaçıncı?",["1.","5."],"Hep aşağıdan sayılır."],["Nota bir basamak yukarı çıkarsa klavyede ne yaparsın?",["Bir sağdaki beyaz tuşa","Bir soldaki beyaz tuşa","Siyah tuşa"],"Yukarı ince, ince de sağda."],["Yan yana iki çizgi arasında kaç nota yeri var?",["Bir","İki","Yok"],"Aradaki boşluk da bir nota."]]}
+  ]},
+  "3.2": {"sure":4,"ozet":"Sol anahtarı ikinci çizgiyi sarar; o çizgi Sol’dür.","ogretir":{"sag":["Sol4"]},"adimlar":[
+    {"tur":"anlat","baslik":"Sol anahtarı","metin":"Dizeğin başındaki bu işaret kıvrımıyla ikinci çizgiyi sarar. Sardığı çizgi Sol notasıdır, adını da oradan alır. İnce sesler, yani çoğunlukla sağ el, bu anahtarla yazılır.","parca":{"sag":"Sol4/4","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Sol"]},
+    {"tur":"parca","baslik":"Sol’ü çal","metin":"Orta Do’dan sağa beşinci tuş. Serçe parmağınla bas.","parca":{"sag":"Sol4 Sol4 Sol4/2 | Sol4 Sol4 Sol4/2","konum":{"sag":"Do4"},"hiz":72,"baslik":"Sol’ü çal"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"soru","sorular":[["Sol anahtarı hangi çizgiyi sarar?",["İkinci çizgi","Birinci çizgi","Üçüncü çizgi"],"Kaybolursan bu çizgiye dön: orası Sol."]]}
+  ]},
+  "3.3": {"sure":4,"ozet":"Orta Do, dizeğin altındaki küçük ek çizgide durur.","ogretir":{"sag":["Do4"]},"adimlar":[
+    {"tur":"anlat","baslik":"Orta Do’nun kendi çizgisi var","metin":"Beş çizgi yetmeyince küçük bir ek çizgi çizilir. Dizeğin hemen altındaki ek çizgi, ortasından geçtiği nota: orta Do.","parca":{"sag":"Do4/4","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Do"]},
+    {"tur":"parca","baslik":"Do’yu çal","metin":"Sağ elin başparmağıyla.","parca":{"sag":"Do4 Do4 Do4/2 | Do4/2 Do4/2","konum":{"sag":"Do4"},"hiz":72,"baslik":"Do’yu çal"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"okuma","notalar":{"sag":["Do4","Sol4"]},"satir":2}
+  ]},
+  "3.4": {"sure":4,"ozet":"Re, ilk çizginin hemen altında asılıdır.","ogretir":{"sag":["Re4"]},"adimlar":[
+    {"tur":"anlat","baslik":"Re, çizginin altında","metin":"Do’dan bir basamak yukarı: ek çizgi yok, ilk çizginin altına değiyor. İkinci parmak.","parca":{"sag":"Do4/2 Re4/2","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Do","Re"]},
+    {"tur":"parca","baslik":"Do ve Re","parca":{"sag":"Do4 Re4 Do4 Re4 | Re4 Re4 Do4/2","konum":{"sag":"Do4"},"hiz":72,"baslik":"Do ve Re"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"okuma","notalar":{"sag":["Do4","Re4","Sol4"]},"satir":2}
+  ]},
+  "3.5": {"sure":4,"ozet":"Mi, birinci çizginin üstündedir.","ogretir":{"sag":["Mi4"]},"adimlar":[
+    {"tur":"anlat","baslik":"Mi, birinci çizgide","metin":"Çizgi notanın tam ortasından geçer. Üçüncü parmak.","parca":{"sag":"Do4 Re4 Mi4/2","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Do","Re","Mi"]},
+    {"tur":"parca","baslik":"Üç basamak","metin":"Yukarı ve aşağı yürü.","parca":{"sag":"Do4 Re4 Mi4 Re4 | Do4 Re4 Mi4/2 | Mi4 Re4 Do4/2","konum":{"sag":"Do4"},"hiz":72,"baslik":"Üç basamak"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"okuma","notalar":{"sag":["Do4","Re4","Mi4","Sol4"]},"satir":2}
+  ]},
+  "3.6": {"sure":6,"ozet":"Üç notayı dizekten okuyup bir ezgi çaldın.","ogretir":{},"adimlar":[
+    {"tur":"parca","baslik":"Üç notayla ilk ezgi","parca":{"sag":"Mi4 Re4 Do4 Re4 | Mi4 Mi4 Mi4/2 | Re4 Re4 Mi4 Re4 | Do4/4","konum":{"sag":"Do4"},"hiz":72,"baslik":"Üç notayla ilk ezgi"},"asamalar":["dinle","bekle","ritim:0.8","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"eser":true},
+    {"tur":"parca","baslik":"Bir de bunu, dinlemeden","metin":"Ezgiyi kulağından değil, kâğıttan çıkar.","parca":{"sag":"Do4 Do4 Re4 Mi4 | Re4 Re4 Do4/2 | Mi4 Re4 Mi4 Re4 | Do4/4","konum":{"sag":"Do4"},"hiz":72,"baslik":"Bir de bunu, dinlemeden"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}}
+  ]},
+  "3.7": {"sure":4,"ozet":"Fa, birinci aralıktadır.","ogretir":{"sag":["Fa4"]},"adimlar":[
+    {"tur":"anlat","baslik":"Fa, ilk aralıkta","metin":"Birinci ve ikinci çizginin arasındaki boşluğu doldurur. Dördüncü parmak.","parca":{"sag":"Mi4/2 Fa4/2","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Mi","Fa"]},
+    {"tur":"parca","baslik":"Mi ve Fa","parca":{"sag":"Mi4 Fa4 Mi4 Re4 | Mi4 Fa4 Mi4/2 | Fa4 Mi4 Re4 Do4 | Do4/4","konum":{"sag":"Do4"},"hiz":72,"baslik":"Mi ve Fa"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"okuma","notalar":{"sag":["Do4","Re4","Mi4","Fa4"]},"satir":2}
+  ]},
+  "3.8": {"sure":4,"ozet":"Do’dan Sol’e beş nota: elin altında hepsi hazır.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Beş nota, beş parmak","metin":"Sol’ü anahtarı öğrenirken görmüştün. Şimdi beşi bir arada: her parmak kendi basamağını çalıyor.","parca":{"sag":"Do4 Re4 Mi4 Fa4 | Sol4/4","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Do","Re","Mi","Fa","Sol"]},
+    {"tur":"parca","baslik":"Çık ve in","parca":{"sag":"Do4 Re4 Mi4 Fa4 | Sol4 Fa4 Mi4 Re4 | Do4/4","konum":{"sag":"Do4"},"hiz":72,"baslik":"Çık ve in"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"okuma","notalar":{"sag":["Do4","Re4","Mi4","Fa4","Sol4"]},"satir":2}
+  ]},
+  "3.9": {"sure":8,"ozet":"İki ezgiyi nota kâğıdından çaldın.","ogretir":{},"adimlar":[
+    {"tur":"parca","baslik":"Neşeye Övgü","metin":"Bu ezgiyi adlarıyla çalmıştın. Şimdi aynı ezgi kâğıtta.","parca":{"sag":"Mi4 Mi4 Fa4 Sol4 | Sol4 Fa4 Mi4 Re4 | Do4 Do4 Re4 Mi4 | Mi4 Re4 Re4/2 | Mi4 Mi4 Fa4 Sol4 | Sol4 Fa4 Mi4 Re4 | Do4 Do4 Re4 Mi4 | Re4 Do4 Do4/2","konum":{"sag":"Do4"},"hiz":72,"baslik":"Neşeye Övgü"},"asamalar":["dinle","bekle","ritim:0.8","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"eser":true},
+    {"tur":"parca","baslik":"Ay Işığında (Au clair de la lune)","metin":"Eski bir Fransız ezgisi.","parca":{"sag":"Do4 Do4 Do4 Re4 | Mi4/2 Re4/2 | Do4 Mi4 Re4 Re4 | Do4/4","konum":{"sag":"Do4"},"hiz":72,"baslik":"Ay Işığında (Au clair de la lune)"},"asamalar":["dinle","bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"eser":true}
+  ]},
+  "3.10": {"sure":5,"ozet":"Beş notayı görür görmez tanıyorsun.","ogretir":{},"adimlar":[
+    {"tur":"okuma","notalar":{"sag":["Do4","Re4","Mi4","Fa4","Sol4"]},"satir":3},
+    {"tur":"parca","baslik":"İlk kez gördüğün ezgi","metin":"Dinlemeden çal. Önce gözünle oku.","parca":{"sag":"Sol4 Mi4 Fa4 Re4 | Mi4 Do4 Re4/2 | Sol4 Fa4 Mi4 Re4 | Do4/4","konum":{"sag":"Do4"},"hiz":72,"baslik":"İlk kez gördüğün ezgi"},"asamalar":["bak:20","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"parmak":"ilk"}
+  ]}
+}

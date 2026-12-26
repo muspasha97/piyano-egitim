@@ -1,0 +1,36 @@
+{
+  "5.1": {"sure":5,"ozet":"Ölçü çizgisi vuruşları kümeler; 4/4’te her kümede dört vuruş var.","ogretir":{"im":["olcu","4/4"]},"adimlar":[
+    {"tur":"anlat","baslik":"Vuruşlar kümelere ayrılır","metin":"Dik çizgiler müziği ölçülere böler. Baştaki 4/4’ün üstteki sayısı “her ölçüde dört vuruş”, alttaki “vuruş birimi dörtlük” demek. Her ölçünün ilk vuruşu biraz daha ağırdır.","parca":{"sag":"Do4 Re4 Mi4 Fa4 | Sol4/2 Mi4/2 | Do4/4","hiz":76}},
+    {"tur":"parca","baslik":"Ölçüleri hisset","metin":"Her ölçünün birincisine biraz ağırlık ver.","parca":{"hiz":76,"konum":{"sag":"Do4"},"sag":"Do4 Mi4 Re4 Mi4 | Fa4 Mi4 Re4/2 | Sol4 Fa4 Mi4 Re4 | Do4/4","baslik":"Ölçüleri hisset"},"asamalar":["bekle","ritim:1"]},
+    {"tur":"soru","sorular":[["4/4’ün üstündeki 4 ne söyler?",["Her ölçüde dört vuruş","Dört ölçü","Dört parmak"],"Üst sayı: kaç vuruş."],["Bu ölçü tamam mı?",["Evet, dört vuruş","Hayır, bir vuruş eksik"],"2 + 1 + 1 = 4.",{"sag":"Mi4/2 Re4 Do4"}]]}
+  ]},
+  "5.2": {"sure":5,"ozet":"3/4 döner: güçlü, hafif, hafif. Noktalı ikilik üç vuruş.","ogretir":{"im":["3/4","s3"]},"adimlar":[
+    {"tur":"anlat","baslik":"Üç vuruşluk ölçü: vals","metin":"3/4’te her ölçü üç vuruş: BİR iki üç. Bir ölçüyü tek notayla doldurmak için ikiliğin yanına nokta konur. Nokta, notayı yarısı kadar uzatır: 2 + 1 = 3.","parca":{"sag":"Do4 Mi4 Sol4 | Fa4/3","olcu":"3/4","hiz":96}},
+    {"tur":"parca","baslik":"Küçük vals","metin":"Birinci vuruşa yaslan.","parca":{"hiz":100,"konum":{"sag":"Do4"},"sag":"Do4 Mi4 Sol4 | Sol4/2 Mi4 | Fa4 Mi4 Re4 | Mi4/3 | Do4 Mi4 Sol4 | Sol4/2 Mi4 | Fa4 Re4 Re4 | Do4/3","olcu":"3/4","baslik":"Küçük vals"},"asamalar":["dinle","bekle","ritim:0.75","ritim:1"],"eser":true},
+    {"tur":"parca","baslik":"Sol elle vals","parca":{"sol":"Do3/2 Mi3 | Sol3/3 | Fa3 Mi3 Re3 | Do3/3","olcu":"3/4","hiz":96,"konum":{"sol":"Do3"},"baslik":"Sol elle vals"},"asamalar":["bekle","ritim:1"]}
+  ]},
+  "5.3": {"sure":4,"ozet":"2/4 kısa adımdır: güçlü, hafif.","ogretir":{"im":["2/4"]},"adimlar":[
+    {"tur":"anlat","baslik":"İki vuruşluk ölçü","metin":"2/4 marş gibi yürür: BİR iki, BİR iki. Birçok halk ezgisi böyledir.","parca":{"sag":"Do4 Re4 | Mi4/2","olcu":"2/4","hiz":84}},
+    {"tur":"parca","baslik":"Kısa marş","parca":{"hiz":92,"konum":{"sag":"Do4"},"sag":"Do4 Mi4 | Sol4 Mi4 | Fa4 Re4 | Mi4/2 | Do4 Mi4 | Sol4 Mi4 | Re4 Re4 | Do4/2","olcu":"2/4","baslik":"Kısa marş"},"asamalar":["bekle","ritim:1"]},
+    {"tur":"soru","sorular":[["Bu ölçü sayısı ne olmalı?",["3/4","4/4","2/4"],"Üç dörtlük var.",{"sag":"Do4 Re4 Mi4","olcu":"3/4"}]]}
+  ]},
+  "5.4": {"sure":5,"ozet":"İkilik sus çizgiye oturur, birlik sus çizgiden sarkar.","ogretir":{"im":["r2","r4"]},"adimlar":[
+    {"tur":"anlat","baslik":"Uzun suslar","metin":"Çizginin üstüne oturan dikdörtgen iki vuruş, çizgiden aşağı sarkan ise bütün ölçü boyunca susmak demek.","parca":{"sag":"Do4 Mi4 -/2 | -/4 | Sol4/2 -/2","hiz":76},"altyazi":["","","2 vuruş","bütün ölçü"]},
+    {"tur":"parca","baslik":"Soru, sessizlik, cevap","metin":"Susarken say. Müzik sessizlikte de yürüyor.","parca":{"hiz":76,"konum":{"sag":"Do4"},"sag":"Do4 Mi4 Sol4 - | -/4 | Sol4 Mi4 Do4 - | -/4 | Re4 Fa4 -/2 | Mi4 Re4 Do4/2","baslik":"Soru, sessizlik, cevap"},"asamalar":["dinle","ritim:1"]},
+    {"tur":"soru","sorular":[["Bütün ölçü susmak için hangisi?",["Çizgiden sarkan","Çizgiye oturan","Zikzak"],"Ağır olan aşağı sarkar: uzun sus."]]}
+  ]},
+  "5.5": {"sure":5,"ozet":"Uzatma bağı aynı iki notayı tek ses yapar.","ogretir":{"im":["bag"]},"adimlar":[
+    {"tur":"anlat","baslik":"Çizgiyi aşan ses","metin":"Aynı iki notayı birleştiren kavis: ikincisine yeniden basma, ilkini tutmaya devam et. Böylece ses ölçü çizgisini aşar.","parca":{"sag":"Mi4/2 Sol4/2~ | Sol4/4","hiz":76},"altyazi":["","bas","basma, tut"]},
+    {"tur":"parca","baslik":"Uzun nefes","metin":"Bağlı notalarda süreleri topla.","parca":{"hiz":76,"konum":{"sag":"Do4"},"sag":"Do4 Re4 Mi4/2~ | Mi4/2 Fa4/2 | Sol4/4~ | Sol4/2 Mi4/2 | Re4/2 Fa4/2~ | Fa4 Mi4 Re4/2 | Do4/4","baslik":"Uzun nefes"},"asamalar":["dinle","bekle","ritim:1"]},
+    {"tur":"soru","sorular":[["İkinci notaya basar mısın?",["Hayır, tutarım","Evet, yeniden basarım"],"Aynı nota, aynı yükseklik: uzatma bağı.",{"sag":"Sol4/2 Mi4/2~ | Mi4/4"}]]}
+  ]},
+  "5.6": {"sure":6,"ozet":"Bazı ezgiler birinci vuruştan önce başlar.","ogretir":{"im":["eksik"]},"adimlar":[
+    {"tur":"anlat","baslik":"Eksik ölçü","metin":"Bazı ezgiler birinci vuruşu beklemez. Baştaki eksik ölçüye girmeden önce ilk vuruşları içinden say.","parca":{"sag":"Do4 Mi4 Fa4 | Sol4/4","hiz":96},"altyazi":["2","3","4","1"]},
+    {"tur":"parca","baslik":"Azizler Geldiğinde (When the Saints)","metin":"Say: bir, sonra gir.","parca":{"hiz":116,"konum":{"sag":"Do4"},"sag":"Do4 Mi4 Fa4 | Sol4/4~ | Sol4 Do4 Mi4 Fa4 | Sol4/4~ | Sol4 Do4 Mi4 Fa4 | Sol4/2 Mi4/2 | Do4/2 Mi4/2 | Re4/4~ | Re4 Mi4 Mi4 Re4 | Do4/3 Do4 | Mi4/2 Sol4 Sol4 | Fa4/4 | Fa4/2 Mi4 Fa4 | Sol4/2 Mi4/2 | Do4/2 Re4/2 | Do4/4","baslik":"Azizler Geldiğinde (When the Saints)"},"asamalar":["dinle","bekle","ritim:0.7","ritim:0.9"],"eser":true}
+  ]},
+  "5.7": {"sure":6,"ozet":"Ölçüyü sayarak, susa ve bağa uyarak okuyorsun.","ogretir":{},"adimlar":[
+    {"tur":"okuma","notalar":{"sag":["Do4","Re4","Mi4","Fa4","Sol4"],"sol":["Do3","Re3","Mi3","Fa3","Sol3"]},"satir":2},
+    {"tur":"parca","baslik":"Çalmadan önce bak","metin":"Kaç vuruşluk? Sus nerede? Bağ var mı?","parca":{"hiz":84,"konum":{"sag":"Do4"},"sag":"Sol4 Mi4 Fa4 | Re4/3 | Mi4 - Re4 | Do4/3","olcu":"3/4","baslik":"Çalmadan önce bak"},"asamalar":["bak:25","ritim:1"],"parmak":"ilk"},
+    {"tur":"parca","baslik":"Sol elle ilk görüş","parca":{"sol":"Do3/2 Sol3/2 | Fa3 Mi3 Re3/2~ | Re3/2 Mi3 Re3 | Do3/4","hiz":76,"konum":{"sol":"Do3"},"baslik":"Sol elle ilk görüş"},"asamalar":["bak:25","ritim:1"],"parmak":"ilk"}
+  ]}
+}

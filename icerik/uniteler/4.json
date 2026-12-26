@@ -1,0 +1,38 @@
+{
+  "4.1": {"sure":4,"ozet":"Fa anahtarının iki noktası Fa çizgisini gösterir.","ogretir":{"sol":["Fa3"]},"adimlar":[
+    {"tur":"anlat","baslik":"Fa anahtarı","metin":"Kalın sesler, yani çoğunlukla sol el, bu anahtarla yazılır. İki nokta dördüncü çizgiyi ortalar; o çizgi Fa’dır.","parca":{"sol":"Fa3/4","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Fa"]},
+    {"tur":"parca","baslik":"Fa’yı çal","metin":"Orta Do’dan sola doğru ilk Fa. Sol elin serçe parmağıyla.","parca":{"sol":"Fa3 Fa3 Fa3/2 | Fa3/2 Fa3/2","konum":{"sol":"Fa3"},"hiz":72,"baslik":"Fa’yı çal"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"soru","sorular":[["Fa anahtarının iki noktası arasındaki çizgi?",["Fa","Sol","Do"],"Sol anahtarı Sol’ü, Fa anahtarı Fa’yı gösterir."],["Aynı yerdeki nota iki anahtarda aynı mı okunur?",["Hayır","Evet"],"Önce anahtara bak, sonra notaya."]]}
+  ]},
+  "4.2": {"sure":4,"ozet":"Orta Do bu dizekte üstteki ek çizgide, Si hemen altında.","ogretir":{"sol":["Do4","Si3"]},"adimlar":[
+    {"tur":"anlat","baslik":"Aynı orta Do, bu kez yukarıda","metin":"Sağ elin dizeğinde altta duran orta Do, sol elin dizeğinde üstteki ek çizgidedir. Tuş aynı tuş. Si de onun hemen altında, dizeğin üstüne oturur.","parca":{"sol":"Do4/2 Si3/2","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Do","Si"]},
+    {"tur":"parca","baslik":"Do ve Si","metin":"Sol elin başparmağı Do’da, ikinci parmağı Si’de.","parca":{"sol":"Do4 Si3 Do4 Si3 | Do4 Do4 Si3/2 | Si3 Si3 Do4/2","konum":{"sol":"Fa3"},"hiz":72,"baslik":"Do ve Si"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"okuma","notalar":{"sol":["Do4","Si3","Fa3"]},"satir":2}
+  ]},
+  "4.3": {"sure":4,"ozet":"La en üst çizgide, Sol onun altındaki aralıkta.","ogretir":{"sol":["La3","Sol3"]},"adimlar":[
+    {"tur":"anlat","baslik":"La ve Sol","metin":"La beşinci çizginin üstünde, Sol dördüncü aralıkta. Üçüncü ve dördüncü parmak.","parca":{"sol":"Do4 Si3 La3 Sol3","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Do","Si","La","Sol"]},
+    {"tur":"parca","baslik":"Aşağı in, geri çık","parca":{"sol":"Do4 Si3 La3/2 | Sol3 La3 Si3/2 | Do4 Si3 La3 Sol3 | Do4/4","konum":{"sol":"Fa3"},"hiz":72,"baslik":"Aşağı in, geri çık"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"okuma","notalar":{"sol":["Do4","Si3","La3","Sol3"]},"satir":2}
+  ]},
+  "4.4": {"sure":4,"ozet":"Do’dan Fa’ya sol elin beş notası tamam.","ogretir":{},"adimlar":[
+    {"tur":"parca","baslik":"Beş nota, beş parmak","metin":"Başparmak Do’da, serçe parmak Fa’da.","parca":{"sol":"Do4 Si3 La3 Sol3 | Fa3/4 | Fa3 Sol3 La3 Si3 | Do4/4","konum":{"sol":"Fa3"},"hiz":72,"baslik":"Beş nota, beş parmak"},"asamalar":["dinle","bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"okuma","notalar":{"sol":["Do4","Si3","La3","Sol3","Fa3"]},"satir":2}
+  ]},
+  "4.5": {"sure":6,"ozet":"Sol elinle iki ezgi çaldın.","ogretir":{},"adimlar":[
+    {"tur":"parca","baslik":"Akşam yürüyüşü","metin":"Yavaş ve bağlı.","parca":{"sol":"La3 Sol3 Fa3 Sol3 | La3 La3 La3/2 | Sol3 Sol3 La3 Sol3 | Fa3/4","konum":{"sol":"Fa3"},"hiz":72,"baslik":"Akşam yürüyüşü"},"asamalar":["dinle","bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Merdiven","metin":"Dinlemeden, kâğıttan oku.","parca":{"sol":"Fa3 La3 Sol3 Si3 | La3 Do4 Si3/2 | Do4 Si3 La3 Sol3 | Fa3/4","konum":{"sol":"Fa3"},"hiz":72,"baslik":"Merdiven"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}}
+  ]},
+  "4.6": {"sure":5,"ozet":"Sol elin yeni yeri: serçe parmak kalın Do’da.","ogretir":{"sol":["Mi3","Re3","Do3"]},"adimlar":[
+    {"tur":"anlat","baslik":"Üç nota daha aşağı","metin":"Mi üçüncü aralıkta, Re üçüncü çizgide, Do ikinci aralıkta. Sol elini Do’dan Sol’e taşı: serçe Do’da, başparmak Sol’de.","parca":{"sol":"Fa3 Mi3 Re3 Do3","hiz":72},"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["Fa","Mi","Re","Do"]},
+    {"tur":"parca","baslik":"Yeni yerinde","parca":{"sol":"Do3 Re3 Mi3 Fa3 | Sol3 Fa3 Mi3 Re3 | Do3/4","konum":{"sol":"Do3"},"hiz":72,"baslik":"Yeni yerinde"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"okuma","notalar":{"sol":["Do3","Re3","Mi3","Fa3","Sol3"]},"satir":2}
+  ]},
+  "4.7": {"sure":7,"ozet":"Sağ elde bildiğin ezgileri sol elinle de okudun.","ogretir":{},"adimlar":[
+    {"tur":"parca","baslik":"Neşeye Övgü, sol elle","metin":"Aynı ezgi, Fa anahtarında.","parca":{"sol":"Mi3 Mi3 Fa3 Sol3 | Sol3 Fa3 Mi3 Re3 | Do3 Do3 Re3 Mi3 | Re3 Do3 Do3/2","konum":{"sol":"Do3"},"hiz":72,"baslik":"Neşeye Övgü, sol elle"},"asamalar":["bekle","ritim:0.8","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"eser":true},
+    {"tur":"parca","baslik":"Sallanan sandalye","parca":{"sol":"Do3 Mi3 Sol3 Mi3 | Fa3 Re3 Mi3/2 | Sol3 Fa3 Mi3 Re3 | Do3/4","konum":{"sol":"Do3"},"hiz":72,"baslik":"Sallanan sandalye"},"asamalar":["bekle","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false}}
+  ]},
+  "4.8": {"sure":6,"ozet":"İki anahtarı ayırt ederek okuyorsun.","ogretir":{},"adimlar":[
+    {"tur":"okuma","notalar":{"sol":["Do3","Re3","Mi3","Fa3","Sol3","La3","Si3","Do4"]},"satir":3},
+    {"tur":"parca","baslik":"İlk kez gördüğün ezgi","metin":"Önce yarım dakika oku.","parca":{"sol":"Sol3 Mi3 Do3 Mi3 | Fa3 Fa3 Mi3/2 | Re3 Mi3 Fa3 Re3 | Do3/4","konum":{"sol":"Do3"},"hiz":72,"baslik":"İlk kez gördüğün ezgi"},"asamalar":["bak:20","ritim:1"],"cizim":{"olcuCizgisi":false,"zamanIsareti":false},"parmak":"ilk"}
+  ]}
+}

@@ -1,0 +1,15 @@
+{
+  "uniteler": [
+    {"no":1,"ad":"Klavyeyi tanı","dersler":["Kalın ve ince sesler","Siyah tuşların düzeni","Bütün Do'ları bul","Do, Re, Mi","Fa, Sol, La, Si","Oturuş ve el","Parmak numaraları","Beş parmakla ilk ezgi","Ünite tekrarı"]},
+    {"no":2,"ad":"Ritim","dersler":["Vuruş ve sayma","Dörtlük","İkilik","Birlik","Hepsi bir arada","Ünite tekrarı"]},
+    {"no":3,"ad":"Dizek","dersler":["Beş çizgi, dört aralık","Sol anahtarı","Do'nun yeri","Re","Mi","Üç notayla ilk ezgi","Fa","Sol","Beş notayla ezgiler","Nota okuma"]},
+    {"no":4,"ad":"Sol el","dersler":["Fa anahtarı","Orta Do ve Si","La ve Sol","Beş nota birden","Sol elle ilk ezgiler","Elin yeni yeri","Sol elle ezgiler","Nota okuma"]},
+    {"no":5,"ad":"Ölçü","dersler":["Ölçü çizgisi ve 4/4","3/4 ve noktalı ikilik","2/4","Uzun suslar","Uzatma bağı","Eksik ölçü","Ünite tekrarı"]},
+    {"no":6,"ad":"İki el birlikte","dersler":["Çift dizek","Uzun ses üstüne ezgi","Zıt yön, aynı yön","İki elle ilk parça","Tekrar işareti","Hareketli sol el","Çift dizek okuma"]},
+    {"no":7,"ad":"Akıcı okuma","dersler":["Adım ve atlama","Dörtlü ve beşli","Köşe taşı notalar","La ve Si","Üst notalar","Kalın notalar","Ek çizgiler","Sekizlik","Sekizlik sus","İleri bakmak","İlk görüşte çalmak"]},
+    {"no":8,"ad":"Siyah tuşlar","dersler":["Diyez","Bemol","Natürel","Yarım ses, tam ses","Do majör gam, sağ el","Do majör gam, sol el","Sol majör","Fa majör","Ünite tekrarı"]},
+    {"no":9,"ad":"Akorlar","dersler":["Akor nedir","Fa ve Sol akorları","Harflerle akor adları","La minör akoru","Çevrim","G7","Kırık akor","Harflerden eşlik","Akorlu parça"]},
+    {"no":10,"ad":"Müzikalite","dersler":["Hafif ve gür","Büyüyen, küçülen ses","Legato","Staccato","Pedal","Noktalı dörtlük","Onaltılık","La minör ton","Başka donanımlar","6/8","Hız sözleri"]},
+    {"no":11,"ad":"Repertuvar","dersler":["Yeni sayfa nasıl okunur","Öbür işaretler","Zor yeri çalışmak","Menuet, ilk yarı","Menuet, tamamı","Für Elise","Kâtibim","Do majör Prelüd","Yalnızca kâğıt","Son sayfa"]}
+  ]
+}

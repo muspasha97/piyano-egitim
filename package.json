@@ -1,0 +1,6 @@
+{
+  "name": "piyano-egitim",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "dosyalar": "node araclar/dosyalar.mjs", "start": "node araclar/sunucu.mjs" }
+}

@@ -1,0 +1,33 @@
+{
+  "6.1": {"sure":5,"ozet":"Üst dizek sağ el, alt dizek sol el; aynı hizadakiler birlikte çalınır.","ogretir":{"im":["cift"]},"adimlar":[
+    {"tur":"anlat","baslik":"İki dizek, iki el","metin":"Süslü ayraç iki dizeği birleştirir. Üstteki çoğunlukla sağ el, alttaki sol el. Alt alta duran notalar aynı anda çalınır; hep soldan sağa, dikey bak.","parca":{"sag":"Do4/4 | -/4 | Sol4/4","sol":"-/4 | Do3/4 | Do3/4","hiz":80}},
+    {"tur":"parca","baslik":"Sırayla","metin":"Önce sağ, sonra sol. Eller yerinde beklesin.","parca":{"hiz":72,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Do4 Re4 Mi4/2 | -/4 | Mi4 Fa4 Sol4/2 | -/4","sol":"-/4 | Do3 Re3 Mi3/2 | -/4 | Mi3 Re3 Do3/2","baslik":"Sırayla"},"asamalar":["dinle","bekle:iki","ritim:iki:1"]},
+    {"tur":"okuma","notalar":{"sag":["Do4","Re4","Mi4","Fa4","Sol4"],"sol":["Do3","Re3","Mi3","Fa3","Sol3"]},"satir":2}
+  ]},
+  "6.2": {"sure":6,"ozet":"Bir el tutarken öbürü yürüyebilir.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Biri tutar, biri yürür","metin":"Sol el uzun sesi basar ve bekler. Sağ el üstünde yürür. Sol elin parmağı tuştan kalkmasın.","parca":{"sag":"Do4 Re4 Mi4 Fa4 | Sol4/4","sol":"Do3/4 | Do3/4","hiz":76}},
+    {"tur":"parca","baslik":"Uzun ses üstüne","parca":{"hiz":72,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Mi4 Re4 Do4 Re4 | Mi4 Mi4 Mi4/2 | Re4 Re4 Mi4 Re4 | Do4/4","sol":"Do3/4 | Do3/4 | Sol3/4 | Do3/4","baslik":"Uzun ses üstüne"},"asamalar":["bekle:sag","bekle:sol","bekle:iki","ritim:iki:0.8","ritim:iki:1"],"eser":true},
+    {"tur":"parca","baslik":"Şimdi sol el yürüsün","parca":{"hiz":72,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Sol4/4 | Fa4/4 | Mi4/4 | Do4/4","sol":"Do3 Mi3 Sol3 Mi3 | Fa3 Mi3 Re3/2 | Do3 Re3 Mi3 Re3 | Do3/4","baslik":"Şimdi sol el yürüsün"},"asamalar":["bekle:sol","bekle:iki","ritim:iki:0.8"]}
+  ]},
+  "6.3": {"sure":6,"ozet":"Zıt yönde aynı parmaklar, aynı yönde ayrı parmaklar çalışır.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Ayna gibi","metin":"Başparmaklar içte: eller birbirinden uzaklaşırken iki elde aynı numaralı parmaklar çalışır. İki elin ilk ortak hareketi için en kolayı bu.","parca":{"sag":"Do4 Re4 Mi4 Fa4 | Sol4/4","sol":"Do4 Si3 La3 Sol3 | Fa3/4","hiz":72}},
+    {"tur":"parca","baslik":"Zıt yön","metin":"İki başparmak da orta Do’yu paylaşıyor; ilk Do’ya biri bassa yeter.","parca":{"sag":"Do4 Re4 Mi4 Fa4 | Sol4 Fa4 Mi4 Re4 | Do4/4","sol":"Do4 Si3 La3 Sol3 | Fa3 Sol3 La3 Si3 | Do4/4","konum":{"sag":"Do4","sol":"Fa3"},"hiz":66,"baslik":"Zıt yön"},"asamalar":["bekle:iki","ritim:iki:0.8","ritim:iki:1"]},
+    {"tur":"anlat","baslik":"Aynı yöne","metin":"Şimdi iki el de sağa yürüyor. Sağda 1-2-3, solda 5-4-3. Yavaş başla; beynin alışana kadar karışması normal.","parca":{"sag":"Do4 Re4 Mi4/2","sol":"Do3 Re3 Mi3/2","hiz":60}},
+    {"tur":"parca","baslik":"Aynı yön","parca":{"hiz":60,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Do4 Re4 Mi4/2 | Mi4 Re4 Do4/2 | Do4 Mi4 Sol4/2 | Do4/4","sol":"Do3 Re3 Mi3/2 | Mi3 Re3 Do3/2 | Do3 Mi3 Sol3/2 | Do3/4","baslik":"Aynı yön"},"asamalar":["bekle:iki","ritim:iki:0.8"]}
+  ]},
+  "6.4": {"sure":8,"ozet":"İki elinle ilk bütün parçanı çaldın.","ogretir":{},"adimlar":[
+    {"tur":"parca","baslik":"Neşeye Övgü, iki elle","metin":"Önce elleri ayrı ayrı öğren. Birleştirirken hızı düşür.","parca":{"hiz":84,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Mi4 Mi4 Fa4 Sol4 | Sol4 Fa4 Mi4 Re4 | Do4 Do4 Re4 Mi4 | Mi4 Re4 Re4/2 | Mi4 Mi4 Fa4 Sol4 | Sol4 Fa4 Mi4 Re4 | Do4 Do4 Re4 Mi4 | Re4 Do4 Do4/2","sol":"Do3/4 | Sol3/4 | Do3/4 | Sol3/4 | Do3/4 | Sol3/4 | Do3/4 | Sol3/2 Do3/2","baslik":"Neşeye Övgü, iki elle"},"asamalar":["dinle","bekle:sag","bekle:sol","bekle:iki","ritim:iki:0.6","ritim:iki:0.8","ritim:iki:1"],"eser":true}
+  ]},
+  "6.5": {"sure":5,"ozet":"İki noktalı çift çizgi: o bölümü bir daha çal.","ogretir":{"im":["tekrar"]},"adimlar":[
+    {"tur":"anlat","baslik":"Tekrar işareti","metin":"İki noktalı kalın çizgiyi görünce geri dön: ters duran benzerine kadar, o yoksa en başa. İkinci gelişte devam et.","parca":{"sag":"Do4 Mi4 Sol4 Mi4 | Fa4 Re4 Do4/2 :|","hiz":84}},
+    {"tur":"parca","baslik":"İki kez","metin":"Dönüşte durma, vuruş kesilmesin.","parca":{"hiz":80,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Do4 Re4 Mi4 Do4 | Fa4 Mi4 Re4/2 | Sol4 Fa4 Mi4 Re4 | Do4/2 Do4/2 :|","sol":"Do3/4 | Sol3/4 | Sol3/4 | Do3/4 :|","baslik":"İki kez"},"asamalar":["bekle:iki","ritim:iki:0.8"]}
+  ]},
+  "6.6": {"sure":8,"ozet":"Sol elin her ölçüde hareket ettiği bir parça çaldın.","ogretir":{},"adimlar":[
+    {"tur":"parca","baslik":"Küçük Hans (Hänschen klein)","metin":"Sol el her ölçüde yer değiştiriyor. Atlamaları önce tek başına çalış.","parca":{"hiz":92,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Sol4 Mi4 Mi4/2 | Fa4 Re4 Re4/2 | Do4 Re4 Mi4 Fa4 | Sol4 Sol4 Sol4/2 | Sol4 Mi4 Mi4/2 | Fa4 Re4 Re4/2 | Do4 Mi4 Sol4 Sol4 | Do4/4","sol":"Do3/2 Do3/2 | Sol3/2 Sol3/2 | Do3/2 Sol3/2 | Do3/2 Mi3/2 | Do3/2 Do3/2 | Sol3/2 Sol3/2 | Do3/2 Sol3/2 | Do3/4","baslik":"Küçük Hans (Hänschen klein)"},"asamalar":["dinle","bekle:sag","bekle:sol","bekle:iki","ritim:iki:0.6","ritim:iki:0.8"],"eser":true}
+  ]},
+  "6.7": {"sure":6,"ozet":"İki dizeği birlikte, ilk görüşte okudun.","ogretir":{},"adimlar":[
+    {"tur":"okuma","notalar":{"sag":["Do4","Re4","Mi4","Fa4","Sol4"],"sol":["Do3","Re3","Mi3","Fa3","Sol3","La3","Si3"]},"satir":2},
+    {"tur":"parca","baslik":"İlk görüş: sırayla","metin":"Önce bak: hangi ölçüde hangi el?","parca":{"hiz":72,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Do4 Mi4 Re4 Fa4 | Mi4/4 | -/4 | Do4/4","sol":"-/4 | -/4 | Sol3 Fa3 Mi3 Re3 | Do3/4","baslik":"İlk görüş: sırayla"},"asamalar":["bak:30","ritim:iki:0.9"],"parmak":"ilk"},
+    {"tur":"parca","baslik":"İlk görüş: birlikte","parca":{"hiz":72,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Sol4 Fa4 Mi4 Re4 | Mi4/2 Do4/2 | Re4 Mi4 Fa4 Re4 | Do4/4","sol":"Do3/4 | Do3/4 | Sol3/4 | Do3/4","baslik":"İlk görüş: birlikte"},"asamalar":["bak:30","ritim:iki:0.8"],"parmak":"ilk"}
+  ]}
+}

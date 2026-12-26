@@ -1,0 +1,61 @@
+{
+  "7.1": {"sure":5,"ozet":"Çizgiden aralığa adım, çizgiden çizgiye atlama.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Notaları tek tek değil, aradaki yolu oku","metin":"Çizgiden hemen yanındaki aralığa geçen nota yandaki tuştur: adım. Çizgiden çizgiye ya da aralıktan aralığa geçerse bir tuş atlarsın.","parca":{"sag":"Do4 Re4 Mi4 Fa4 | Do4 Mi4 Sol4 Mi4","hiz":76},"altyazi":["","adım","adım","adım","","atla","atla","atla"]},
+    {"tur":"parca","baslik":"Adım mı, atlama mı?","metin":"Nota adını söyleme; yalnızca yönü ve uzaklığı oku.","parca":{"hiz":76,"konum":{"sag":"Do4"},"sag":"Do4 Re4 Mi4 Sol4 | Fa4 Mi4 Re4/2 | Mi4 Do4 Re4 Fa4 | Mi4/2 Do4/2","baslik":"Adım mı, atlama mı?"},"asamalar":["bekle","ritim:1"],"parmak":"ilk"},
+    {"tur":"parca","baslik":"Sol elle de aynı","parca":{"hiz":76,"konum":{"sol":"Do3"},"sol":"Sol3 Mi3 Fa3 Re3 | Mi3 Do3 Re3/2 | Do3 Mi3 Sol3 Fa3 | Mi3/2 Do3/2","baslik":"Sol elle de aynı"},"asamalar":["bekle","ritim:1"],"parmak":"ilk"},
+    {"tur":"soru","sorular":[["Çizgiden çizgiye geçen iki nota arasında kaç beyaz tuş atlanır?",["Bir","Hiç","İki"],"Aradaki aralıkta duran nota atlanır."],["Bu ne?",["Atlama","Adım"],"İkisi de çizgide.",{"sag":"Mi4/2 Sol4/2"}]]}
+  ]},
+  "7.2": {"sure":5,"ozet":"Dörtlü ve beşliyi şeklinden tanıyorsun.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Uzaklığın adı: aralık","metin":"İki nota arasındaki basamakları, ikisini de sayarak ölçeriz. Do-Re ikili, Do-Mi üçlü, Do-Fa dörtlü, Do-Sol beşli. Üçlü ve beşlide iki nota da aynı cinstendir: ikisi de çizgide ya da ikisi de aralıkta. Dörtlüde biri çizgide, biri aralıkta.","parca":{"sag":"Do4/2 Mi4/2 | Do4/2 Fa4/2 | Do4/2 Sol4/2","hiz":76},"altyazi":["","üçlü","","dörtlü","","beşli"]},
+    {"tur":"parca","baslik":"Dörtlüler ve beşliler","metin":"Beşlide elin açıklığı tamdır: birinci ve beşinci parmak.","parca":{"hiz":76,"konum":{"sag":"Do4"},"sag":"Do4 Sol4 Do4 Fa4 | Mi4 Do4 Re4/2 | Re4 Sol4 Mi4 Do4 | Fa4 Do4 Do4/2","baslik":"Dörtlüler ve beşliler"},"asamalar":["bekle","ritim:1"],"parmak":"ilk"},
+    {"tur":"parca","baslik":"Sol elle","parca":{"hiz":76,"konum":{"sol":"Do3"},"sol":"Do3 Sol3 Fa3 Do3 | Re3 Sol3 Mi3/2 | Sol3 Do3 Fa3 Re3 | Do3/4","baslik":"Sol elle"},"asamalar":["bekle","ritim:1"],"parmak":"ilk"},
+    {"tur":"soru","sorular":[["Bu aralık ne?",["Beşli","Dörtlü","Üçlü"],"Do-Re-Mi-Fa-Sol: beş basamak.",{"sag":"Do4/2 Sol4/2"}],["Bu aralık ne?",["Dörtlü","Beşli","Üçlü"],"Biri çizgide, biri aralıkta; dört basamak.",{"sag":"Re4/2 Sol4/2"}]]}
+  ]},
+  "7.3": {"sure":4,"ozet":"Üç Do ve iki anahtar notası: kaybolunca döneceğin yerler.","ogretir":{"sag":["Do5"]},"adimlar":[
+    {"tur":"anlat","baslik":"Köşe taşların","metin":"Her notayı baştan saymak yavaştır. Birkaç notayı ezbere tanı, öbürlerini onlara göre bul. Sağda orta Do, anahtarın Sol’ü ve üçüncü aralıktaki yeni Do. Solda Do’lar ve anahtarın Fa’sı.","parca":{"sag":"Do4 Sol4 Do5/2","sol":"Do4 Fa3 Do3/2","hiz":72}},
+    {"tur":"okuma","notalar":{"sag":["Do4","Sol4","Do5"],"sol":["Do4","Fa3","Do3"]},"satir":3}
+  ]},
+  "7.4": {"sure":7,"ozet":"Sol ile üst Do arası tamam: La ve Si.","ogretir":{"sag":["La4","Si4"]},"adimlar":[
+    {"tur":"anlat","baslik":"La ve Si","metin":"La ikinci aralıkta, Si tam ortadaki üçüncü çizgide. Sol’den üst Do’ya yürü.","parca":{"sag":"Sol4 La4 Si4 Do5","hiz":76},"altyazi":["Sol","La","Si","Do"]},
+    {"tur":"parca","baslik":"Sağ el yeni yerinde","metin":"Başparmak Sol’de.","parca":{"sag":"Sol4 La4 Si4 Do5 | Do5 Si4 La4/2 | Si4 Sol4 La4 Si4 | Sol4/4","konum":{"sag":"Sol4"},"hiz":76,"baslik":"Sağ el yeni yerinde"},"asamalar":["bekle","ritim:1"]},
+    {"tur":"okuma","notalar":{"sag":["Fa4","Sol4","La4","Si4","Do5"]},"satir":2},
+    {"tur":"parca","baslik":"Daha Dün Annemizin","metin":"Sağ el La’ya uzanıyor; parmak numaralarına uy.","parca":{"hiz":92,"sag":"Do4(1) Do4(1) Sol4(4) Sol4(4) | La4(5) La4(5) Sol4(4)/2 | Fa4(4) Fa4(4) Mi4(3) Mi4(3) | Re4(2) Re4(2) Do4(1)/2 | Sol4(5) Sol4(5) Fa4(4) Fa4(4) | Mi4(3) Mi4(3) Re4(2)/2 | Sol4(5) Sol4(5) Fa4(4) Fa4(4) | Mi4(3) Mi4(3) Re4(2)/2 | Do4(1) Do4(1) Sol4(4) Sol4(4) | La4(5) La4(5) Sol4(4)/2 | Fa4(4) Fa4(4) Mi4(3) Mi4(3) | Re4(2) Re4(2) Do4(1)/2","sol":"Do3/4 | Fa3/2 Do3/2 | Re3/2 Do3/2 | Sol3/2 Do3/2 | Mi3/2 Re3/2 | Do3/2 Sol3/2 | Mi3/2 Re3/2 | Do3/2 Sol3/2 | Do3/4 | Fa3/2 Do3/2 | Re3/2 Do3/2 | Sol3/2 Do3/2","konum":{"sol":"Do3"},"baslik":"Daha Dün Annemizin"},"asamalar":["dinle","bekle:sag","bekle:sol","bekle:iki","ritim:iki:0.6","ritim:iki:0.8"],"eser":true}
+  ]},
+  "7.5": {"sure":5,"ozet":"Sağ elin dizeği üst Sol’e kadar tamam.","ogretir":{"sag":["Re5","Mi5","Fa5","Sol5"]},"adimlar":[
+    {"tur":"anlat","baslik":"Üst yarı","metin":"Üst Do’dan devam: Re dördüncü çizgide, Mi son aralıkta, Fa beşinci çizgide, Sol onun üstünde.","parca":{"sag":"Do5 Re5 Mi5 Fa5 | Sol5/4","hiz":76},"altyazi":["Do","Re","Mi","Fa","Sol"]},
+    {"tur":"parca","baslik":"Yukarıdaki beş nota","metin":"Başparmak üst Do’da. Parmaklar aşağıdakiyle aynı.","parca":{"sag":"Do5 Re5 Mi5 Do5 | Mi5 Fa5 Sol5/2 | Sol5 Fa5 Mi5 Re5 | Do5/4","konum":{"sag":"Do5"},"hiz":76,"baslik":"Yukarıdaki beş nota"},"asamalar":["bekle","ritim:1"]},
+    {"tur":"okuma","notalar":{"sag":["Do5","Re5","Mi5","Fa5","Sol5"]},"satir":2},
+    {"tur":"okuma","notalar":{"sag":["Mi4","Sol4","Si4","Re5","Fa5","La4","Do5","Mi5"]},"satir":2}
+  ]},
+  "7.6": {"sure":5,"ozet":"Sol elin kalın notaları: Si, La, Sol.","ogretir":{"sol":["Si2","La2","Sol2"]},"adimlar":[
+    {"tur":"anlat","baslik":"Dizeğin dibine doğru","metin":"Kalın Do’nun altında Si ikinci çizgide, La birinci aralıkta, Sol birinci çizgide.","parca":{"sol":"Do3 Si2 La2 Sol2","hiz":72},"altyazi":["Do","Si","La","Sol"]},
+    {"tur":"parca","baslik":"Kalınlarda yürü","metin":"Serçe parmak kalın Sol’de.","parca":{"sol":"Sol2 La2 Si2 Do3 | Re3 Do3 Si2/2 | La2 Si2 Do3 La2 | Sol2/4","konum":{"sol":"Sol2"},"hiz":72,"baslik":"Kalınlarda yürü"},"asamalar":["bekle","ritim:1"]},
+    {"tur":"okuma","notalar":{"sol":["Sol2","La2","Si2","Do3","Re3"]},"satir":2}
+  ]},
+  "7.7": {"sure":5,"ozet":"Ek çizgiler dizeği iki yöne uzatır.","ogretir":{"sag":["Si3","La3","Sol3"],"sol":["Re4","Mi4"]},"adimlar":[
+    {"tur":"anlat","baslik":"Sağ el orta Do’nun altına iniyor","metin":"Dizek bitince ek çizgilerle devam eder. Do’nun altında Si, sonra ikinci ek çizgide La, onun altında Sol.","parca":{"sag":"Do4 Si3 La3 Sol3","hiz":72},"altyazi":["Do","Si","La","Sol"]},
+    {"tur":"anlat","baslik":"Sol el orta Do’nun üstüne çıkıyor","metin":"Do’nun üstünde Re, sonra ikinci ek çizgide Mi. Bu tuşlar iki dizekte de yazılabilir; hangi elin çalacağını dizek söyler.","parca":{"sol":"Do4/2 Re4/2 | Mi4/4","hiz":72},"altyazi":["Do","Re","Mi"]},
+    {"tur":"okuma","notalar":{"sag":["Sol3","La3","Si3","Do4","Re4"],"sol":["La3","Si3","Do4","Re4","Mi4"]},"satir":3}
+  ]},
+  "7.8": {"sure":7,"ozet":"İki sekizlik bir vuruşa sığar: “ve” diye say.","ogretir":{"im":["s0.5"]},"adimlar":[
+    {"tur":"anlat","baslik":"Yarım vuruşluk nota: sekizlik","metin":"Sapının ucunda çengel olan nota yarım vuruş sürer. Yan yana gelince çengeller tek bir kirişte birleşir. Say: bir-ve, iki-ve.","parca":{"sag":"Do4/0.5 Re4/0.5 Mi4/0.5 Fa4/0.5 Sol4/2","hiz":72},"altyazi":["1","ve","2","ve","3 - 4"]},
+    {"tur":"parca","baslik":"Bir-ve, iki-ve","parca":{"hiz":66,"konum":{"sag":"Do4"},"sag":"Do4 Do4 Re4/0.5 Re4/0.5 Mi4 | Fa4/0.5 Mi4/0.5 Re4/0.5 Do4/0.5 Re4/2 | Mi4 Sol4 Fa4/0.5 Mi4/0.5 Re4 | Do4/4","baslik":"Bir-ve, iki-ve"},"asamalar":["dinle","bekle","ritim:0.8","ritim:1"]},
+    {"tur":"parca","baslik":"Frère Jacques","metin":"Orta bölümde serçe parmak La’ya uzanır.","parca":{"hiz":88,"sag":"Do4(1) Re4(2) Mi4(3) Do4(1) | Do4(1) Re4(2) Mi4(3) Do4(1) | Mi4(1) Fa4(2) Sol4(3)/2 | Mi4(1) Fa4(2) Sol4(3)/2 | Sol4(4)/0.5 La4(5)/0.5 Sol4(4)/0.5 Fa4(3)/0.5 Mi4(2) Do4(1) | Sol4(4)/0.5 La4(5)/0.5 Sol4(4)/0.5 Fa4(3)/0.5 Mi4(2) Do4(1) | Do4(4) Sol3(1) Do4(4)/2 | Do4(4) Sol3(1) Do4(4)/2","sol":"Do3/4 | Do3/4 | Do3/4 | Do3/4 | Do3/2 Sol3/2 | Do3/2 Sol3/2 | Do3 Sol3 Do3/2 | Do3 Sol3 Do3/2","konum":{"sol":"Do3"},"baslik":"Frère Jacques"},"asamalar":["dinle","bekle:sag","bekle:sol","bekle:iki","ritim:iki:0.6","ritim:iki:0.8"],"eser":true}
+  ]},
+  "7.9": {"sure":4,"ozet":"Sekizlik sus: yarım vuruş sessizlik.","ogretir":{"im":["r0.5"]},"adimlar":[
+    {"tur":"anlat","baslik":"Yarım vuruşluk sus","metin":"Tek çengelli bu işaret yarım vuruş sessizlik. Notayı kısa bırak ve saymaya devam et.","parca":{"sag":"Do4/0.5 -/0.5 Mi4/0.5 -/0.5 Sol4/2","hiz":72},"altyazi":["1","ve","2","ve","3 - 4"]},
+    {"tur":"parca","baslik":"Boşluklar","parca":{"hiz":66,"konum":{"sag":"Do4"},"sag":"Do4/0.5 -/0.5 Do4/0.5 -/0.5 Mi4/2 | Re4/0.5 -/0.5 Re4/0.5 -/0.5 Fa4/2 | Mi4/0.5 Fa4/0.5 Sol4 Fa4/0.5 -/0.5 Re4 | Do4/4","baslik":"Boşluklar"},"asamalar":["dinle","bekle","ritim:1"]},
+    {"tur":"soru","sorular":[["Toplam kaç vuruş?",["2","1","3"],"Yarım + yarım + bir.",{"sag":"Do4/0.5 -/0.5 Mi4"}]]}
+  ]},
+  "7.10": {"sure":7,"ozet":"Gözün elinin önünde gitmeyi öğrendi.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"İleri bak","metin":"İyi okuyanlar çaldıkları notaya değil, bir sonrakine bakar. Uzun notayı tutarken gözünü hemen ilerlet; tek tek nota değil, “üç adım yukarı” gibi parçalar gör.","parca":{"sag":"Do4 Re4 Mi4 Fa4 | Sol4/4","hiz":76},"altyazi":["","","","","şimdi ileri bak"]},
+    {"tur":"parca","baslik":"Kırmızı işaret yok","metin":"Bu kez hangi notada olduğunu sen izle.","parca":{"hiz":76,"konum":{"sag":"Do4"},"sag":"Mi4 Fa4 Sol4/2 | Fa4 Mi4 Re4/2 | Mi4 Re4 Do4 Mi4 | Re4/4 | Mi4 Fa4 Sol4/2 | Fa4 Mi4 Re4/2 | Mi4/0.5 Re4/0.5 Do4 Re4 Re4 | Do4/4","baslik":"Kırmızı işaret yok"},"asamalar":["bekle","ritim:0.8"],"takip":false,"parmak":"ilk"},
+    {"tur":"parca","baslik":"Jingle Bells","metin":"Tekrarlanan notalarda gözün boş kalıyor; onu ileri gönder.","parca":{"hiz":120,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Mi4 Mi4 Mi4/2 | Mi4 Mi4 Mi4/2 | Mi4 Sol4 Do4 Re4 | Mi4/4 | Fa4 Fa4 Fa4 Fa4 | Fa4 Mi4 Mi4 Mi4/0.5 Mi4/0.5 | Sol4 Sol4 Fa4 Re4 | Do4/4","sol":"Do3/4 | Do3/4 | Do3/4 | Do3/4 | Fa3/4 | Do3/4 | Sol3/4 | Do3/4","baslik":"Jingle Bells"},"asamalar":["dinle","bekle:sag","bekle:sol","bekle:iki","ritim:iki:0.6","ritim:iki:0.8"],"eser":true}
+  ]},
+  "7.11": {"sure":6,"ozet":"İlk kez gördüğün bir satırı durmadan çalabiliyorsun.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"İlk görüşte çalmanın kuralı","metin":"Önce bak: ölçü, anahtar, ellerin yeri, en zor ölçü. Sonra yavaş bir hız seç. Başlayınca durma ve geri dönme; yanlış nota geçer, vuruş kalır."},
+    {"tur":"parca","baslik":"Birinci satır","parca":{"hiz":66,"konum":{"sag":"Do4"},"sag":"Sol4 Fa4/0.5 Mi4/0.5 Re4/2 | Mi4 Do4 Re4/2 | Fa4 Mi4/0.5 Re4/0.5 Mi4 Sol4 | Do4/4","baslik":"Birinci satır"},"asamalar":["bak:30","ritim:1"],"parmak":"ilk"},
+    {"tur":"parca","baslik":"İkinci satır","parca":{"sol":"Sol2/2 Si2/2 | Re3 Do3 Si2/2 | La2 Si2 Do3 Re3 | Sol2/4","konum":{"sol":"Sol2"},"hiz":66,"baslik":"İkinci satır"},"asamalar":["bak:30","ritim:1"],"parmak":"ilk"},
+    {"tur":"parca","baslik":"İki elle","metin":"Bundan sonra her gün “İlk kez gördüğün parça” bölümünden bir tane çal.","parca":{"hiz":63,"konum":{"sag":"Do4","sol":"Do3"},"sag":"Mi4 Re4 Do4/2 | Fa4 Mi4 Re4/2 | Sol4 Fa4 Mi4 Re4 | Do4/4","sol":"Do3/4 | Sol3/4 | Sol3/4 | Do3/4","baslik":"İki elle"},"asamalar":["bak:30","ritim:iki:1"],"parmak":"ilk"}
+  ]}
+}

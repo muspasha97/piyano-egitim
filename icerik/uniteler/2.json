@@ -1,0 +1,36 @@
+{
+  "2.1": {"sure":4,"ozet":"Müziğin altında hiç durmayan, eşit bir vuruş var.","ogretir":{"im":["s1"]},"adimlar":[
+    {"tur":"anlat","baslik":"Müziğin nabzı","metin":"Yürürken adımların eşit aralıklıdır; müzik de öyle yürür. Bu eşit adımların her birine vuruş denir. Ekrandaki her siyah nota bir vuruş.","parca":{"sag":"x x x x","hiz":72},"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["1","2","3","4"]},
+    {"tur":"parca","baslik":"Vuruşla birlikte bas","metin":"Herhangi bir tuşu kullan. Metronom önce dört kez sayacak, sonra her tıkta bir kez bas.","parca":{"sag":"x x x x | x x x x","hiz":72,"baslik":"Vuruşla birlikte bas"},"asamalar":["dinle","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Biraz daha uzun","metin":"İçinden say: bir, iki, üç, dört.","parca":{"sag":"x x x x | x x x x | x x x x | x x x x","hiz":72,"baslik":"Biraz daha uzun"},"asamalar":["ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Biraz daha hızlı","metin":"Vuruş hızlansa da eşit kalır.","parca":{"sag":"x x x x | x x x x | x x x x | x x x x","hiz":96,"baslik":"Biraz daha hızlı"},"asamalar":["ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}}
+  ]},
+  "2.2": {"sure":4,"ozet":"Dörtlük nota bir vuruş sürer, sustuğun yerde de sayarsın.","ogretir":{"im":["r1"]},"adimlar":[
+    {"tur":"anlat","baslik":"Bir vuruşluk nota: dörtlük","metin":"İçi dolu, saplı nota bir vuruş sürer. Adı dörtlük. Zikzak işaret de bir vuruşluk sessizlik: dörtlük sus. Susarken de saymaya devam et.","parca":{"sag":"x x x -","hiz":72},"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["1","2","3","4"]},
+    {"tur":"parca","baslik":"Dördüncüde sus","metin":"Üç kez bas, dördüncü vuruşta elini kaldır ama say.","parca":{"sag":"x x x - | x x x -","hiz":72,"baslik":"Dördüncüde sus"},"asamalar":["dinle","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Sus yer değiştiriyor","metin":"Önce gözünle oku, susları bul.","parca":{"sag":"x x - x | x - x x | x x x - | x x x x","hiz":72,"baslik":"Sus yer değiştiriyor"},"asamalar":["dinle","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"soru","sorular":[["Dörtlük sus ne yaptırır?",["Bir vuruş beklersin","Vuruşu atlarsın","Notayı uzatırsın"],"Sessizlik de sayılır, vuruş hiç durmaz."]]}
+  ]},
+  "2.3": {"sure":4,"ozet":"İkilik nota iki vuruş sürer: bas ve tut.","ogretir":{"im":["s2"]},"adimlar":[
+    {"tur":"anlat","baslik":"İki vuruşluk nota: ikilik","metin":"İçi boş, saplı nota iki vuruş sürer. Birincide bas, ikincide tuşu bırakmadan bekle.","parca":{"sag":"x/2 x/2","hiz":72},"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["1 - 2","3 - 4"]},
+    {"tur":"parca","baslik":"Bas ve tut","metin":"Say: bir-iki, üç-dört. Yalnızca birde ve üçte basıyorsun.","parca":{"sag":"x/2 x/2 | x/2 x/2","hiz":72,"baslik":"Bas ve tut"},"asamalar":["dinle","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Dörtlükle karışık","metin":"Uzun notada acele etme.","parca":{"sag":"x x x/2 | x x x/2 | x/2 x x | x/2 x/2","hiz":72,"baslik":"Dörtlükle karışık"},"asamalar":["dinle","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Kendin oku","parca":{"sag":"x/2 x x | x x x/2 | x x x x | x/2 x/2","hiz":72,"baslik":"Kendin oku"},"asamalar":["ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}}
+  ]},
+  "2.4": {"sure":4,"ozet":"Birlik nota dört vuruş sürer.","ogretir":{"im":["s4"]},"adimlar":[
+    {"tur":"anlat","baslik":"Dört vuruşluk nota: birlik","metin":"Sapı olmayan içi boş nota dört vuruş sürer. Bir kez bas, dörde kadar sayarak tut.","parca":{"sag":"x/4","hiz":72},"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false},"altyazi":["1 - 2 - 3 - 4"]},
+    {"tur":"parca","baslik":"Dört say","metin":"Tuşu dördüncü vuruşun sonuna kadar bırakma.","parca":{"sag":"x/4 | x/4","hiz":72,"baslik":"Dört say"},"asamalar":["dinle","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Uzundan kısaya","parca":{"sag":"x/4 | x/2 x/2 | x x x x | x/4","hiz":72,"baslik":"Uzundan kısaya"},"asamalar":["dinle","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"soru","sorular":[["Hangisi en uzun?",["Birlik","İkilik","Dörtlük"],"Birlik 4, ikilik 2, dörtlük 1 vuruş."]]}
+  ]},
+  "2.5": {"sure":5,"ozet":"Üç süreyi karışık okuyabiliyorsun.","ogretir":{},"adimlar":[
+    {"tur":"parca","baslik":"Oku ve çal","metin":"Başlamadan önce baştan sona gözünle oku.","parca":{"sag":"x x x/2 | x/4 | x/2 x x | x/4","hiz":72,"baslik":"Oku ve çal"},"asamalar":["dinle","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Suslar da var","parca":{"sag":"x x x - | x/2 x - | x - x - | x/4","hiz":72,"baslik":"Suslar da var"},"asamalar":["dinle","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Daha hızlı","metin":"Aynı kurallar, biraz daha hareketli.","parca":{"sag":"x/2 x x | x x x x | x/2 x/2 | x/4","hiz":100,"baslik":"Daha hızlı"},"asamalar":["ritim:0.8","ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}}
+  ]},
+  "2.6": {"sure":5,"ozet":"Vuruşu kaçırmadan ritim okuyabiliyorsun.","ogretir":{},"adimlar":[
+    {"tur":"soru","sorular":[["Kaç vuruş sürer?",["2","1","4"],"İçi boş ve saplı: ikilik.",{"sag":"x/2"}],["Kaç vuruş sürer?",["4","2","1"],"Sapı yok: birlik.",{"sag":"x/4"}],["Toplam kaç vuruş?",["4","3","5"],"1 + 1 + 2 = 4.",{"sag":"x x x/2"}]],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"İlk kez gördüğün ritim","metin":"Dinlemeden, doğrudan oku.","parca":{"sag":"x - x x | x/2 x/2 | x x - x | x/4","hiz":72,"baslik":"İlk kez gördüğün ritim"},"asamalar":["ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}},
+    {"tur":"parca","baslik":"Son bir tane","parca":{"sag":"x/2 x - | x x x/2 | x - x/2 | x x x/2","hiz":84,"baslik":"Son bir tane"},"asamalar":["ritim:1"],"cizim":{"ritim":true,"olcuCizgisi":false,"zamanIsareti":false}}
+  ]}
+}

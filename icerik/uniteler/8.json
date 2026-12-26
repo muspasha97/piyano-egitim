@@ -1,0 +1,46 @@
+{
+  "8.1": {"sure":5,"ozet":"Diyez, notayı hemen sağdaki tuşa taşır.","ogretir":{"im":["#"]},"adimlar":[
+    {"tur":"anlat","baslik":"Diyez","metin":"Notanın önündeki bu işaret “hemen sağdaki tuş” demek; çoğunlukla siyah tuştur. Fa diyez, Fa’nın sağındaki siyah tuş. Etkisi ölçünün sonuna kadar sürer.","parca":{"sag":"Fa4/2 Fa#4/2 | Sol4/4","hiz":72},"altyazi":["Fa","Fa diyez","Sol"]},
+    {"tur":"parca","baslik":"Fa ve Fa diyez","metin":"Siyah tuşa elini içeri kaydırarak bas, parmağını uzatıp gerginleştirme.","parca":{"hiz":76,"konum":{"sag":"Do4"},"sag":"Fa4 Sol4 Fa4/2 | Fa#4 Sol4 Fa#4/2 | Mi4 Fa#4 Sol4 Mi4 | Re4 Fa#4 Sol4/2","baslik":"Fa ve Fa diyez"},"asamalar":["bekle","ritim:0.8"]},
+    {"tur":"okuma","notalar":{"sag":["Fa4","Fa#4","Sol4","Do#4","Do4","Sol#4"]},"satir":2}
+  ]},
+  "8.2": {"sure":5,"ozet":"Bemol, notayı hemen soldaki tuşa taşır.","ogretir":{"im":["b"]},"adimlar":[
+    {"tur":"anlat","baslik":"Bemol","metin":"Bu işaret “hemen soldaki tuş” demek. Si bemol, Si’nin solundaki siyah tuş. Aynı siyah tuşun iki adı olabilir: La diyez ile Si bemol aynı tuş.","parca":{"sag":"Si4/2 Sib4/2 | La4/4","hiz":72},"altyazi":["Si","Si bemol","La"]},
+    {"tur":"parca","baslik":"Si bemollü ezgi","metin":"Başparmak Fa’da.","parca":{"sag":"Fa4 Sol4 La4 Sib4 | Do5 Sib4 La4/2 | Sib4 La4 Sol4 La4 | Fa4/4","konum":{"sag":"Fa4"},"hiz":76,"baslik":"Si bemollü ezgi"},"asamalar":["bekle","ritim:1"]},
+    {"tur":"okuma","notalar":{"sag":["Sib4","Si4","Mib4","Mi4","Lab4","La4"]},"satir":2}
+  ]},
+  "8.3": {"sure":4,"ozet":"Natürel, diyezi ya da bemolü kaldırır.","ogretir":{"im":["n"]},"adimlar":[
+    {"tur":"anlat","baslik":"Natürel","metin":"Aynı ölçüde diyez ya da bemolü geri almak için kullanılır: nota beyaz tuşuna döner.","parca":{"sag":"Fa#4 Sol4 Fa4 Mi4","hiz":72},"altyazi":["diyez","","natürel",""]},
+    {"tur":"parca","baslik":"Siyah, beyaz","parca":{"hiz":66,"konum":{"sag":"Do4"},"sag":"Mi4 Fa#4 Sol4 Fa4 | Mi4 Mib4 Re4/2 | Fa#4 Sol4 Fa4 Re4 | Do4/4","baslik":"Siyah, beyaz"},"asamalar":["bekle","ritim:0.8"]},
+    {"tur":"soru","sorular":[["İkinci Fa hangi tuş?",["Siyah: diyez hâlâ geçerli","Beyaz"],"Diyez ölçü sonuna kadar sürer.",{"sag":"Fa#4 Sol4 Fa#4/2"}]]}
+  ]},
+  "8.4": {"sure":4,"ozet":"Yarım ses bitişik tuş, tam ses bir tuş arası.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"En küçük adım: yarım ses","metin":"Bitişik iki tuş arası yarım ses, siyah ya da beyaz fark etmez. İki yarım ses bir tam ses eder. Mi-Fa ve Si-Do arasında siyah tuş olmadığı için onlar yarım ses.","yakin":["Do4","Do5"],"adlar":["Do4","Re4","Mi4","Fa4","Sol4","La4","Si4","Do5"],"etiket":[["Mi4","Fa4","yarım"],["Si4","Do5","yarım"]]},
+    {"tur":"cal","baslik":"Yarım seslerle yürü","metin":"Her tuşa sırayla bas, hiç atlama. Siyahlarda üçüncü, beyazlarda birinci parmak.","ezgi":[["Do4",1],["Do#4",1],["Re4",1],["Re#4",1],["Mi4",1],["Fa4",1],["Fa#4",1],["Sol4",1]],"parmaklar":[1,3,1,3,1,2,3,1],"yardim":"isaret"},
+    {"tur":"soru","sorular":[["Mi ile Fa arası?",["Yarım ses","Tam ses"],"Aralarında siyah tuş yok."],["Do ile Re arası?",["Tam ses","Yarım ses"],"Aralarında bir siyah tuş var."]]}
+  ]},
+  "8.5": {"sure":6,"ozet":"Başparmak alttan geçer: sekiz nota, beş parmak.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Köprü: başparmak alttan","metin":"Gam, bir Do’dan öbürüne yan yana sekiz notadır. Beş parmak yetmez: üçüncü parmak Mi’deyken başparmak onun altından Fa’ya geçer. Dirseğin savrulmasın.","resim":"kopru"},
+    {"tur":"parca","baslik":"Do majör gam, sağ el","metin":"Tam-tam-yarım-tam-tam-tam-yarım: bu dizilime majör gam denir.","parca":{"hiz":60,"sag":"Do4(1) Re4(2) Mi4(3) Fa4(1) | Sol4(2) La4(3) Si4(4) Do5(5) | Do5(5) Si4(4) La4(3) Sol4(2) | Fa4(1) Mi4(3) Re4(2) Do4(1)","baslik":"Do majör gam, sağ el"},"asamalar":["bekle","ritim:0.8","ritim:1"]},
+    {"tur":"parca","baslik":"Yalnızca köprü","metin":"Üçüncü parmak ve başparmak arasında yumuşak geç.","parca":{"hiz":60,"sag":"Mi4(3) Fa4(1) Mi4(3) Fa4(1) | Re4(2)/0.5 Mi4(3)/0.5 Fa4(1) Sol4(2)/2 | Sol4(2)/0.5 Fa4(1)/0.5 Mi4(3) Re4(2)/2 | Do4(1)/4","baslik":"Yalnızca köprü"},"asamalar":["bekle","ritim:1"]}
+  ]},
+  "8.6": {"sure":6,"ozet":"Sol el gamı ters köprüyle çalar.","ogretir":{},"adimlar":[
+    {"tur":"anlat","baslik":"Sol elde sıra farklı","metin":"Çıkarken 5-4-3-2-1, sonra üçüncü parmak başparmağın üstünden La’ya atlar. İnerken başparmak alttan geçer.","parca":{"sol":"Do3 Re3 Mi3 Fa3 | Sol3 La3 Si3 Do4","hiz":60},"altyazi":["5","4","3","2","1","3","2","1"]},
+    {"tur":"parca","baslik":"Do majör gam, sol el","parca":{"hiz":60,"sol":"Do3(5) Re3(4) Mi3(3) Fa3(2) | Sol3(1) La3(3) Si3(2) Do4(1) | Do4(1) Si3(2) La3(3) Sol3(1) | Fa3(2) Mi3(3) Re3(4) Do3(5)","baslik":"Do majör gam, sol el"},"asamalar":["bekle","ritim:0.8","ritim:1"]},
+    {"tur":"parca","baslik":"İki el sırayla","metin":"Sağ el bitirince sol el devralır.","parca":{"hiz":52,"sag":"Do4(1)/0.5 Re4(2)/0.5 Mi4(3)/0.5 Fa4(1)/0.5 Sol4(2)/0.5 La4(3)/0.5 Si4(4)/0.5 Do5(5)/0.5 | -/4 | Do5(5)/4","sol":"-/4 | Do4(1)/0.5 Si3(2)/0.5 La3(3)/0.5 Sol3(1)/0.5 Fa3(2)/0.5 Mi3(3)/0.5 Re3(4)/0.5 Do3(5)/0.5 | Do3(5)/4","baslik":"İki el sırayla"},"asamalar":["bekle:iki","ritim:iki:0.8"]}
+  ]},
+  "8.7": {"sure":8,"ozet":"Baştaki diyez, bütün Fa’ların Fa diyez olduğunu söyler.","ogretir":{"im":["key:Sol"]},"adimlar":[
+    {"tur":"anlat","baslik":"Donanım","metin":"Diyez bazen notanın değil, anahtarın hemen yanında durur. Buna donanım denir: parça boyunca o ada sahip bütün notalar değişir. Fa çizgisindeki tek diyez Sol majör demek; ezgi Sol’de dinlenir.","parca":{"ton":"Sol","sag":"Sol4 La4 Si4 Do5 | Re5 Mi5 Fa#5 Sol5","hiz":76},"altyazi":["","","","","","","Fa diyez",""]},
+    {"tur":"parca","baslik":"Sol majör gam","metin":"Fa’yı unutma: siyah tuş.","parca":{"hiz":60,"ton":"Sol","sag":"Sol4(1) La4(2) Si4(3) Do5(1) | Re5(2) Mi5(3) Fa#5(4) Sol5(5) | Sol5(5) Fa#5(4) Mi5(3) Re5(2) | Do5(1) Si4(3) La4(2) Sol4(1)","baslik":"Sol majör gam"},"asamalar":["bekle","ritim:1"]},
+    {"tur":"parca","baslik":"Amazing Grace","metin":"Üçüncü vuruştan giriyor. Sol el bas sesleri tutuyor.","parca":{"hiz":84,"ton":"Sol","olcu":"3/4","sag":"Re4(1) | Sol4(3)/2 Si4(5)/0.5 Sol4(3)/0.5 | Si4(5)/2 La4(4) | Sol4(3)/2 Mi4(2) | Re4(1)/2 Re4(1) | Sol4(3)/2 Si4(5)/0.5 Sol4(3)/0.5 | Si4(5)/2 La4(4) | Re5(5)/3~ | Re5(5)/2 Si4(3) | Re5(5)/2 Si4(3)/0.5 Sol4(1)/0.5 | Si4(3)/2 La4(2) | Sol4(3)/2 Mi4(2) | Re4(1)/2 Re4(1) | Sol4(3)/2 Si4(5)/0.5 Sol4(3)/0.5 | Si4(5)/2 La4(4) | Sol4(3)/3~ | Sol4(3)/2","sol":"- | Sol3(1)/3 | Sol3(1)/3 | Do3(5)/3 | Sol3(1)/3 | Sol3(1)/3 | Sol3(1)/3 | Re3(4)/3~ | Re3(4)/3 | Sol3(1)/3 | Sol3(1)/3 | Do3(5)/3 | Sol3(1)/3 | Sol3(1)/3 | Re3(4)/3 | Sol3(1)/3~ | Sol3(1)/2","baslik":"Amazing Grace"},"asamalar":["dinle","bekle:sag","bekle:sol","bekle:iki","ritim:iki:0.6","ritim:iki:0.8"],"eser":true}
+  ]},
+  "8.8": {"sure":8,"ozet":"Tek bemol Fa majör demek: bütün Si’ler Si bemol.","ogretir":{"im":["key:Fa"]},"adimlar":[
+    {"tur":"anlat","baslik":"Tek bemollü donanım","metin":"Si çizgisindeki bemol, bütün Si’leri siyah tuşa indirir. Ezgi Fa’da dinlenir: Fa majör.","parca":{"ton":"Fa","sag":"Fa4 Sol4 La4 Sib4 | Do5 Re5 Mi5 Fa5","hiz":76},"altyazi":["","","","Si bemol","","","",""]},
+    {"tur":"parca","baslik":"Fa majör gam","metin":"Köprü burada dördüncü parmaktan sonra.","parca":{"hiz":60,"ton":"Fa","sag":"Fa4(1) Sol4(2) La4(3) Sib4(4) | Do5(1) Re5(2) Mi5(3) Fa5(4) | Fa5(4) Mi5(3) Re5(2) Do5(1) | Sib4(4) La4(3) Sol4(2) Fa4(1)","baslik":"Fa majör gam"},"asamalar":["bekle","ritim:1"]},
+    {"tur":"parca","baslik":"İyi ki Doğdun","metin":"Üst Do’ya sıçramadan önce gözünle yerini bul.","parca":{"hiz":96,"ton":"Fa","olcu":"3/4","sag":"Do4(1)/0.5 Do4(1)/0.5 | Re4(2) Do4(1) Fa4(4) | Mi4(3)/2 Do4(1)/0.5 Do4(1)/0.5 | Re4(2) Do4(1) Sol4(5) | Fa4(4)/2 Do4(1)/0.5 Do4(1)/0.5 | Do5(5) La4(3) Fa4(1) | Mi4(2) Re4(1) Sib4(5)/0.5 Sib4(5)/0.5 | La4(4) Fa4(2) Sol4(3) | Fa4(2)/2","sol":"- | Fa3(2)/3 | Do3(5)/3 | Do3(5)/3 | Fa3(2)/3 | Fa3(2)/3 | Sib2(5)/3 | Fa3(2)/2 Do3(5) | Fa3(2)/2","baslik":"İyi ki Doğdun"},"asamalar":["dinle","bekle:sag","bekle:sol","bekle:iki","ritim:iki:0.6","ritim:iki:0.8"],"eser":true}
+  ]},
+  "8.9": {"sure":8,"ozet":"Donanımlı bir parçayı iki elle çaldın.","ogretir":{},"adimlar":[
+    {"tur":"okuma","notalar":{"sag":["Fa#4","Fa4","Sib4","Si4","Do#5","Do5"],"sol":["Fa#3","Fa3","Sib2","Si2"]},"satir":2},
+    {"tur":"parca","baslik":"Ali Baba’nın Çiftliği","metin":"Sol majör. Bu ezgide hiç Fa yok ama donanım yine yazılır.","parca":{"hiz":112,"ton":"Sol","sag":"Sol4(4) Sol4(4) Sol4(4) Re4(1) | Mi4(2) Mi4(2) Re4(1)/2 | Si4(5) Si4(5) La4(4) La4(4) | Sol4(3)/3 Re4(1) | Sol4(4) Sol4(4) Sol4(4) Re4(1) | Mi4(2) Mi4(2) Re4(1)/2 | Si4(5) Si4(5) La4(4) La4(4) | Sol4(3)/4","sol":"Sol3(1)/4 | Do3(5)/2 Sol3(1)/2 | Sol3(1)/2 Re3(4)/2 | Sol3(1)/4 | Sol3(1)/2 Si3(1)/2 | Do3(5)/2 Sol3(1)/2 | Sol3(1)/2 Re3(4)/2 | Sol3(1)/4","baslik":"Ali Baba’nın Çiftliği"},"asamalar":["dinle","bekle:sag","bekle:sol","bekle:iki","ritim:iki:0.6","ritim:iki:0.8"],"eser":true}
+  ]}
+}
