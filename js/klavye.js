@@ -42,6 +42,9 @@ export function klavyeKur(kok, ilk = ILK, son = SON) {
   const n2 = (x) => (typeof x === 'number' ? x : midi(x));
   const sinif = (ad, liste) => { for (const [n, t] of tuslar) t.classList.toggle(ad, liste.includes(n)); };
   const api = {
+    konum: (n) => orta.get(n),
+    oktavlar: aralik(ilk, son).filter((n) => n % 12 === 0).map((n) => orta.get(n)[0]),
+    adYaz(kip, adi) { for (const [n, t] of tuslar) if (!siyahMi(n)) t.lastChild.textContent = kip === 'hepsi' || (kip === 'do' && n % 12 === 0) ? adi(n) : ''; },
     basili(n, acik) { tuslar.get(n)?.classList.toggle('basili', acik); },
     isaretle(liste = []) { sinif('hedef', liste.map(n2)); },
     bulundu(liste = []) { sinif('bulundu', liste.map(n2)); },

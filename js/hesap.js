@@ -3,9 +3,10 @@ import { h } from './yap.js';
 import { ayar, ayarla, profil, profilAc, profilEkle, profiller, profilOzeti, profilSil, yedek, yedekYukle } from './ilerleme.js';
 import { tumDersler } from './mufredat.js';
 import { dinle } from './midi.js';
+import { benimkiler, sarkiKaydet } from './kutuphane.js';
 import { cikisGecikmesi, tik, uyariSesi } from './ses.js';
 
-const eve = () => { if (location.hash) location.hash = ''; else dispatchEvent(new Event('hashchange')); };
+const eve = () => { if (/^#(sarki|ortak)=/.test(location.hash)) dispatchEvent(new Event('hashchange')); else if (location.hash) location.hash = ''; else dispatchEvent(new Event('hashchange')); };
 
 export function kimEkrani(sahne) {
   const liste = h('ol'), hata = h('p.not', { role: 'status' });
@@ -17,7 +18,7 @@ export function kimEkrani(sahne) {
     profilEkle(y); eve();
   };
   const dosya = h('input', { type: 'file', accept: '.json,application/json', id: 'yedek', class: 'gizli' });
-  dosya.onchange = async () => { try { yedekYukle(await dosya.files[0].text()); eve(); } catch { hata.textContent = 'Bu dosya bir piyano yedeği değil.'; } dosya.value = ''; };
+  dosya.onchange = async () => { try { const l = yedekYukle(await dosya.files[0].text()); for (const s of l) { try { await sarkiKaydet(s); } catch { /* bozuk şarkı: atla */ } } eve(); } catch { hata.textContent = 'Bu dosya bir piyano yedeği değil.'; } dosya.value = ''; };
   const satirlar = profiller().map((p) => {
     const kac = h('small'); profilOzeti(p.id).then((n) => { kac.textContent = `${n} / ${tumDersler().length} ders`; });
     return h('li', {}, h('button', { onclick: async () => { await profilAc(p.id); eve(); } }, h('span', {}, p.ad), h('span.nokta'), kac));
@@ -31,7 +32,7 @@ export function kimEkrani(sahne) {
   return () => {};
 }
 
-export function ayarEkrani(sahne) {
+export function ayarEkrani(ic) {
   let temizle = [];
   const satir = (yazi, aciklama, ...sag) => h('li', {}, h('div', {}, h('strong', {}, yazi), h('p', {}, aciklama)), h('div.sag', {}, ...sag));
   const secim = (deger, secenekler, f) => { const d = secenekler.map(([v, y]) => h('button', { 'aria-pressed': String(v === deger), onclick: () => { f(v); d.forEach((b, i) => b.setAttribute('aria-pressed', String(secenekler[i][0] === v))); } }, y)); return h('div.secim', {}, d); };
@@ -51,20 +52,19 @@ export function ayarEkrani(sahne) {
     }, 900 + 12 * ms); temizle.push(() => clearTimeout(son));
   }
   const yedekAl = () => {
-    const a = h('a', { href: URL.createObjectURL(new Blob([yedek()], { type: 'application/json' })), download: `piyano-${profil().ad}.json` });
+    const a = h('a', { href: URL.createObjectURL(new Blob([yedek(benimkiler())], { type: 'application/json' })), download: `piyano-${profil().ad}.json` });
     a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   };
   let emin = false;
   const silDugme = h('button.yazi-dugme', { onclick: () => { if (!emin) { emin = true; silDugme.textContent = 'Eminim, bütün ilerlemeyi sil'; return; } profilSil(profil().id); location.hash = 'hesap'; } }, 'Hesabı sil');
-  sahne.replaceChildren(h('section.liste-sayfa.ayarlar', {},
-    h('header', {}, h('button', { onclick: eve }, 'Derslere dön')),
-    h('h1', {}, profil().ad),
+  ic.replaceChildren(h('div.duz.ayarlar', {},
+    h('h1', {}, 'Ayarlar'),
     h('ul', {},
-      satir('Hesap', 'Her hesabın ilerlemesi ayrı tutulur.', h('button.yazi-dugme', { onclick: () => { location.hash = 'hesap'; } }, 'Hesap değiştir')),
+      satir(profil().ad, 'Her hesabın ilerlemesi ayrı tutulur.', h('button.yazi-dugme', { onclick: () => { location.hash = 'hesap'; } }, 'Hesap değiştir')),
       satir('Yanlışta uyarı sesi', 'Yanlış tuşta kısa, tok bir ses.', secim(ayar().uyariSesi, [[true, 'Açık'], [false, 'Kapalı']], (v) => { ayarla({ uyariSesi: v }); uyariSesi(); })),
       satir('Örnekler ve metronom', 'Piyano bağlıysa sesi oradan verebilir.', secim(ayar().ses, [['piyano', 'Piyanodan'], ['tablet', 'Tabletten']], (v) => ayarla({ ses: v }))),
       satir('Vuruş ayarı', 'Doğru zamanda bastığın halde hep “geç” ya da “erken” yazıyorsa ölç.', vurusYazi, dugme),
-      satir('Yedek', 'İlerlemen yalnızca bu cihazda. Başka cihaza bu dosyayla taşırsın.', h('button.yazi-dugme', { onclick: yedekAl }, 'Yedek al')),
+      satir('Yedek', 'İlerlemen yalnızca bu cihazda. Eklediğin şarkılarla birlikte başka cihaza bu dosyayla taşırsın.', h('button.yazi-dugme', { onclick: yedekAl }, 'Yedek al')),
       satir('Piyano bağlantısı', 'Kabloyu ve tuşları yeniden dene.', h('button.yazi-dugme', { onclick: () => { location.hash = 'baglanti'; } }, 'Dene')),
       satir('Hesabı sil', 'Bu işlem geri alınamaz.', silDugme))));
   return () => temizle.forEach((f) => f());

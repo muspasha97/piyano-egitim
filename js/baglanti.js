@@ -30,7 +30,7 @@ const KABLO = `<svg viewBox="0 0 1000 230" role="img" aria-label="Bir ucu tablet
 export function baglantiEkrani(sahne, klavye) {
   const eve = () => { location.hash = ''; };
   const govde = h('div.govde.baglama'), alt = h('footer');
-  sahne.replaceChildren(h('section.ders', {}, h('header', {}, h('button', { onclick: eve }, 'Derslere dön')), govde, alt));
+  sahne.replaceChildren(h('section.ders', {}, h('header', {}, h('button', { onclick: eve }, 'Ana sayfa')), govde, alt));
   let temizle = [];
   const dugme = (y, f) => h('button.dugme', { onclick: f }, y), ikinci = (y, f) => h('button.yazi-dugme', { onclick: f }, y);
   const sayfa = (baslik, metin, svg, ...dugmeler) => {
@@ -75,7 +75,7 @@ export function baglantiEkrani(sahne, klavye) {
       } });
       temizle.push(dur);
     };
-    const son = () => alt.replaceChildren(h('p.soz'), ikinci('Yeniden çal', cal), dugme('Derslere dön', eve));
+    const son = () => alt.replaceChildren(h('p.soz'), ikinci('Yeniden çal', cal), dugme('Ana sayfa', eve));
     alt.replaceChildren(h('p.soz'), ikinci('Kabloyu göster', kablo), dugme('Üç nota çal', cal));
     durumYaz(durum()); baglan();
   }

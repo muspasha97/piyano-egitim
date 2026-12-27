@@ -1,7 +1,7 @@
-// Ders dışı çalışmalar: ısınma, nota kartları, ilk kez görülen parça, parça listesi.
+// Ders dışı çalışmalar: ısınma, nota kartları, ilk kez görülen parça.
 import { h } from './yap.js';
 import { dersEkrani } from './ders.js';
-import { dersBul, ogrenilen, parcalar } from './mufredat.js';
+import { dersBul, ogrenilen } from './mufredat.js';
 import { biten, okumaSeviyesi, okumaSeviyesiYaz, takilanlar } from './ilerleme.js';
 import { SEVIYELER, uret } from './uretec.js';
 
@@ -29,7 +29,7 @@ export const kartlarVar = () => dolu(ogrenilen());
 export function ilkBakis(sahne, klavye) {
   let kapat = () => {};
   const sec = () => sahne.replaceChildren(h('section.liste-sayfa', {},
-    h('header', {}, h('button', { onclick: () => { location.hash = ''; } }, 'Derslere dön')),
+    h('header', {}, h('button', { onclick: () => { location.hash = 'dersler'; } }, 'Derslere dön')),
     h('h1', {}, 'İlk kez gördüğün parça'),
     h('p', {}, 'Her seferinde yeni bir parça yazılır. Yarım dakika bakarsın, sonra durmadan bir kez çalarsın. Nota okumayı en çok bu geliştirir.'),
     h('ol', {}, SEVIYELER.map((s, i) => h(i + 1 === okumaSeviyesi() ? 'li.siradaki' : 'li', {}, h('button', { onclick: () => cal(i + 1) }, h('span.no', {}, String(i + 1)), h('span', {}, s.ad), h('span.nokta'), h('small', {}, i + 1 === okumaSeviyesi() ? 'senin seviyen' : `${s.uzunluk} ölçü`)))))));
@@ -41,15 +41,5 @@ export function ilkBakis(sahne, klavye) {
     } });
   }
   sec();
-  return () => kapat();
-}
-
-export function parcaListesi(sahne, klavye) {
-  let kapat = () => {};
-  const ac = (p) => { kapat = dersEkrani(sahne, klavye, { icerik: { adimlar: [{ ...p.adim, anahtar: `${p.ders.id}:${p.no}` }], ozet: `${p.adim.parca.baslik} bitti.` } }); };
-  sahne.replaceChildren(h('section.liste-sayfa', {},
-    h('header', {}, h('button', { onclick: () => { location.hash = ''; } }, 'Derslere dön')),
-    h('h1', {}, 'Parçalar'),
-    h('ol', {}, parcalar().map((p) => h(biten(p.ders.id) ? 'li' : 'li.yok', {}, h('button', { onclick: () => ac(p) }, h('span', {}, p.adim.parca.baslik), h('span.nokta'), h('small', {}, biten(p.ders.id) ? 'çalıştın' : `${p.ders.id}. derste`)))))));
   return () => kapat();
 }

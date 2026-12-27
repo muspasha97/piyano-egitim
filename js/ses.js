@@ -60,7 +60,7 @@ export function uyariSesi() { if (ayar().uyariSesi) tahta(170, 0.55, performance
 export const cikisGecikmesi = () => (piyanodan() ? 0 : ((ctx?.outputLatency ?? 0) + (ctx?.baseLatency ?? 0)) * 1000);
 
 // Bütün parçayı çalar; notada(grup) her basışta çağrılır.
-export function calGruplar(liste, { vurusMs, notada = () => {}, bitince = () => {} }) {
+export function calGruplar(liste, { vurusMs, notada = () => {}, bitince = () => {}, bas = performance.now() + 60, siddet = 76 }) {
   const olaylar = [];
   for (const g of liste) {
     olaylar.push([g.t * vurusMs, 1, g]);
@@ -70,13 +70,13 @@ export function calGruplar(liste, { vurusMs, notada = () => {}, bitince = () => 
     }
   }
   olaylar.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
-  const bas = performance.now() + 60, acik = new Map(); let i = 0, saat;
+  const acik = new Map(); let i = 0, saat;
   const birak = (m) => { const k = (acik.get(m) ?? 1) - 1; if (k > 0) acik.set(m, k); else { acik.delete(m); sesBirak(m); } };
   (function adim() {
     const an = performance.now() - bas;
     while (i < olaylar.length && olaylar[i][0] <= an) {
       const [, tur, d] = olaylar[i++];
-      if (tur === 0) birak(d); else if (tur === 1) notada(d); else { acik.set(d, (acik.get(d) ?? 0) + 1); sesBas(d, 76); }
+      if (tur === 0) birak(d); else if (tur === 1) notada(d); else { acik.set(d, (acik.get(d) ?? 0) + 1); sesBas(d, siddet); }
     }
     if (i < olaylar.length) saat = setTimeout(adim, Math.max(1, Math.min(20, olaylar[i][0] - an))); else bitince();
   })();

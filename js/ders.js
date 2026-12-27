@@ -18,7 +18,7 @@ const cift = (ezgi) => ezgi.map(([n, s]) => [n && midi(n), s]);
 // ders: { id, ad, icerik: { adimlar, ozet } }. Serbest çalışmalar da aynı ekranı kullanır (id'siz).
 export function dersEkrani(sahne, klavye, ders) {
   const { adimlar, ozet } = ders.icerik;
-  const eve = () => { location.hash = ''; };
+  const eve = () => { location.hash = 'dersler'; };
   const govde = h('div.govde'), alt = h('footer'), sayac = h('span');
   const kok = h('section.ders', {}, h('header', {}, h('button', { onclick: eve }, 'Derslere dön'), sayac), govde, alt);
   sahne.replaceChildren(kok);
@@ -81,7 +81,7 @@ export function dersEkrani(sahne, klavye, ders) {
     surum++; sayac.textContent = ''; kok.classList.remove('etiketli');
     if (ders.id) dersBitti(ders.id);
     const sonraki = ders.id && siradaki(), cokHata = ders.id && hataSayisi > Math.max(8, adimlar.length * 3);
-    const bastan = () => { ders.yeni?.(); no = 0; hataSayisi = 0; ac(); }, git = () => { const a = sonraki ? dersAdresi(sonraki) : ''; if (location.hash === a) bastan(); else location.hash = a; };
+    const bastan = () => { ders.yeni?.(); no = 0; hataSayisi = 0; ac(); }, git = () => { const a = sonraki ? dersAdresi(sonraki) : '#dersler'; if (location.hash === a) bastan(); else location.hash = a; };
     govde.replaceChildren(h('h1', {}, ozet), h('p', {}, hataSayisi === 0 ? 'Hiç yanlış tuşa basmadın.' : `${hataSayisi} kez yanlış tuşa bastın.${cokHata ? ' Yeni konuya geçmeden bu dersi bir daha çalmak iyi olur.' : ''}`));
     const ilerle = sonraki ? 'Sonraki ders' : 'Derslere dön';
     alt.replaceChildren(h('p.soz', {}, sonraki ? `Sırada: ${sonraki.ad}` : ''),

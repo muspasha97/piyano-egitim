@@ -3,9 +3,10 @@ import { h } from './yap.js';
 import { ad, yaziAdi } from './notalar.js';
 import { gruplar, parcaCoz } from './muzik.js';
 import { notaCiz } from './dizek.js';
-import { calGruplar, cikisGecikmesi, tik } from './ses.js';
-import { BekleyenCalisma, RitimHakemi, SessizTakip, enCok, yanlisTarifi } from './degerlendirme.js';
-import { ayar, takildi, temizCaldi } from './ilerleme.js';
+import { calGruplar } from './ses.js';
+import { ritimKos } from './ritim.js';
+import { BekleyenCalisma, SessizTakip, enCok, yanlisTarifi } from './degerlendirme.js';
+import { takildi, temizCaldi } from './ilerleme.js';
 
 // Notanın kâğıtta yazan adı
 const adi = (g, midi) => { const n = g.olaylar.flatMap((o) => o.notalar).find((x) => x.midi === midi); return n?.yazi ? yaziAdi(n.yazi) : ad(midi); };
@@ -96,38 +97,25 @@ export async function parcaAdimi(o) {
   }
 
   function ritim(a, liste, oran = a.oran) {
-    const ms = vurusMs(oran), hazir = model.boylar[aralik.bas ?? 0] < model.boy ? model.boy * 2 - model.boylar[0] : model.boy;
-    const vurus = model.vurus, nabiz = h('div.nabiz', { 'aria-hidden': 'true' });
-    o.bilgi(a.yazi.replace(/\d+ vuruş/, `${Math.round(model.hiz * oran / (vurus === 1.5 ? 1.5 : 1))} vuruş`));
+    const nabiz = h('div.nabiz', { 'aria-hidden': 'true' });
+    o.bilgi(a.yazi.replace(/\d+ vuruş/, `${Math.round(model.hiz * oran / (model.vurus === 1.5 ? 1.5 : 1))} vuruş`));
     o.soyle('Ellerini yerine koy. Önce bir ölçü sayılacak, sonra gir.');
     o.altlik(gec(), o.dugme('Hazırım', basla));
     kagit.simdi(liste[0].olaylar);
     function basla() {
       o.altlik(nabiz, h('button.yazi-dugme', { onclick: ac }, 'Durdur')); kagit.sifirla();
-      const hakem = new RitimHakemi(liste, ms), sifir = performance.now() + 350 + hazir * ms, kayma = cikisGecikmesi() + ayar().gecikme;
-      let t = -hazir, sira = 0, bittiMi = false;
-      const an = () => performance.now() - sifir;
-      const dongu = setInterval(() => {
-        const simdi = an();
-        while (t < liste.toplam - 1e-6 && t * ms < simdi + 140) {
-          const olcuIci = ((t + hazir) % model.boy), guclu = Math.abs(olcuIci) < 1e-6, vurusNo = Math.round(olcuIci / vurus) + 1, zaman = sifir + t * ms, say = t < 0;
-          tik(guclu, zaman);
-          kapat.push(((s) => () => clearTimeout(s))(setTimeout(() => { nabiz.textContent = vurusNo; nabiz.classList.toggle('guclu', guclu); if (say) o.soyle(`Say: ${vurusNo}`); else if (vurusNo === 1 && /^Say/.test(o.soz.textContent)) o.soyle(''); }, Math.max(0, zaman - performance.now()))));
-          t += vurus;
-        }
-        while (sira < liste.length && liste[sira].t * ms <= simdi + 30) kagit.simdi(liste[sira++].olaylar);
-        for (const g of hakem.gecen(simdi - kayma)) { kagit.hata(g.olaylar[0]); kagit.etiket(g.olaylar[0], 'kaçtı', 'kotu'); o.uyar(g.notalar[0] < 0 ? 'Bir vuruş kaçtı. Durma, sonrakinden gir.' : `${g.notalar.map((x) => adi(g, x)).join(', ')} kaçtı. Durma, sonrakinden gir.`, false); }
-        if (simdi > liste.toplam * ms + hakem.pencere + kayma && !bittiMi) { bittiMi = true; clearInterval(dongu); sonuc(hakem.ozet()); }
-      }, 25);
-      kapat.push(() => clearInterval(dongu),
-        o.dinleHam('birak', (n) => hakem.birak(n, an() - kayma)),
-        o.dinleHam('bas', (n, siddet, kaynak, zaman) => {
-          const s = hakem.bas(n, zaman - sifir - kayma);
-          if (s.tur === 'yanlis') { if (an() < -ms) return; o.hata(); klavye.yanlis(n); o.uyar(`${ad(n)} burada yok. Çalmaya devam et.`); return; }
+      kapat.push(ritimKos({
+        model, liste, ms: vurusMs(oran), bitti: sonuc,
+        vurus: (v) => { nabiz.textContent = v.no; nabiz.classList.toggle('guclu', v.guclu); if (v.sayim) o.soyle(`Say: ${v.no}`); else if (v.no === 1 && /^Say/.test(o.soz.textContent)) o.soyle(''); },
+        nota: (g) => kagit.simdi(g.olaylar),
+        kacti: (g) => { kagit.hata(g.olaylar[0]); kagit.etiket(g.olaylar[0], 'kaçtı', 'kotu'); o.uyar(g.notalar[0] < 0 ? 'Bir vuruş kaçtı. Durma, sonrakinden gir.' : `${g.notalar.map((x) => adi(g, x)).join(', ')} kaçtı. Durma, sonrakinden gir.`, false); },
+        basildi: (s, n) => {
+          if (s.tur === 'yanlis') { o.hata(); klavye.yanlis(n); o.uyar(`${ad(n)} burada yok. Çalmaya devam et.`); return; }
           if (s.tur === 'kismi') return;
           kagit.gecti(s.grup.olaylar);
           if (s.tur !== 'tam') { kagit.etiket(s.grup.olaylar[0], s.tur === 'erken' ? 'erken' : 'geç'); o.soyle(s.tur === 'erken' ? 'Biraz erken.' : 'Biraz geç.'); } else if (/^Biraz/.test(o.soz.textContent)) o.soyle('');
-        }));
+        }
+      }));
     }
     function sonuc(z) {
       bitir(); kagit.simdi([]);

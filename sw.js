@@ -1,5 +1,5 @@
 // Çevrimdışı kullanım: önce ağ (yeni sürüm hemen gelsin), ağ yoksa ya da yavaşsa kayıtlı kopya.
-const DEPO = 'piyano-1';
+const DEPO = 'piyano-2';
 const ONEK = 'piyano-';
 
 self.addEventListener('install', (e) => {

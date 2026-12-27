@@ -1,5 +1,5 @@
 // Hesaplar ve ilerleme. Yalnızca bu cihazda saklanır; başka cihaza yedek dosyasıyla taşınır.
-const BOS = () => ({ surum: 2, biten: {}, okuma: {}, takilan: {}, okumaSeviyesi: 1 });
+const BOS = () => ({ surum: 2, biten: {}, okuma: {}, takilan: {}, okumaSeviyesi: 1, begeni: [], listeler: [], calinan: {}, sure: {}, gorunum: {} });
 let kasa = null, veri = null;
 let cihaz = { profiller: [], son: null, ayar: { ses: 'piyano', uyariSesi: true, gecikme: 0 } };
 
@@ -37,12 +37,14 @@ export function profilSil(id) {
   cihazYaz();
 }
 export async function profilOzeti(id) { return Object.keys((id === cihaz.son ? veri : await oku(`profil:${id}`))?.biten ?? {}).length; }
-export const yedek = () => JSON.stringify({ tur: 'piyano-yedek', ad: profil().ad, veri });
+export const yedek = (sarkilar = []) => JSON.stringify({ tur: 'piyano-yedek', ad: profil().ad, veri, sarkilar });
 export function yedekYukle(yazi) {
   const y = JSON.parse(yazi);
   if (y?.tur !== 'piyano-yedek' || typeof y.ad !== 'string' || typeof y.veri?.biten !== 'object') throw new Error('Bu bir piyano yedeği değil.');
-  const { biten = {}, okuma = {}, takilan = {}, okumaSeviyesi = 1 } = y.veri;
-  profilEkle(y.ad.slice(0, 24), { biten, okuma, takilan, okumaSeviyesi });
+  const bos = BOS(), kayit = {};
+  for (const k of Object.keys(bos)) if (y.veri[k] != null && typeof y.veri[k] === typeof bos[k] && Array.isArray(y.veri[k]) === Array.isArray(bos[k])) kayit[k] = y.veri[k];
+  profilEkle(y.ad.slice(0, 24), kayit);
+  return Array.isArray(y.sarkilar) ? y.sarkilar : [];
 }
 export const ayar = () => cihaz.ayar;
 export function ayarla(d) { cihaz.ayar = { ...cihaz.ayar, ...d }; cihazYaz(); }
@@ -57,3 +59,13 @@ export function okumaSeviyesiYaz(s) { veri.okumaSeviyesi = s; yaz(); }
 export function takildi(anahtar, olcu) { veri.takilan[`${anahtar}:${olcu}`] = 2; yaz(); }
 export function temizCaldi(anahtar, olcu) { const k = `${anahtar}:${olcu}`; if (veri.takilan[k] && --veri.takilan[k] <= 0) delete veri.takilan[k]; yaz(); }
 export const takilanlar = () => Object.keys(veri.takilan).map((k) => { const [ders, adim, olcu] = k.split(':'); return { ders, adim: Number(adim), olcu: Number(olcu) }; });
+
+// Kişiye özel kayıtlar: beğeniler, listeler, çalınan şarkılar, görünüm
+export const kisi = () => veri ?? BOS();
+export function kisiYaz(degisen) { if (!veri) return; Object.assign(veri, degisen); yaz(); }
+
+// Cihazın ortak deposu (şarkılar ve ortak kitaplık ayarı)
+export const depoOku = oku;
+export const depoSil = sil;
+export const depoYaz = (k, d) => new Promise((t, h) => { if (!kasa) return h(new Error('Bu tarayıcıda kayıt yapılamıyor.')); const i = kasa.transaction('kayit', 'readwrite'); i.objectStore('kayit').put(d, k); i.oncomplete = () => t(); i.onerror = i.onabort = () => h(new Error('Tablette yer kalmamış olabilir, kaydedilemedi.')); });
+export const depoListe = (onek) => new Promise((t, h) => { if (!kasa) return t([]); const i = kasa.transaction('kayit').objectStore('kayit').getAll(IDBKeyRange.bound(onek, onek + '\uffff')); i.onsuccess = () => t(i.result); i.onerror = () => h(i.error); });
